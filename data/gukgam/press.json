@@ -1,10 +1,23 @@
 {
  "updated": "2026-11-30",
- "updated_at": "2026-11-30 02:41",
+ "updated_at": "2026-11-30 11:00",
  "window": "14d",
  "note": "구글 뉴스 검색 기반 최근 기사. 언론 보도 기준이며 의원실 보도자료 원문이 아님. track='국정감사'·'대정부질문'은 위원 이름·기관명에 '국정감사'를 붙여 검색해 제목에 국감이 들어간 기사. track='소관사업'은 제목에 국감이 없어도 국감 재료가 되는 소관 사업·통계 기사를 주제별로 따로 모은 것으로, 같은 보도자료 받아쓰기가 쌓이지 않게 주제당 5건·21일까지만 남긴다. health=false는 제목에 국감은 있으나 보건복지와 닿는 낱말·기관·위원이 없는 기사(다른 상임위·국감 일반)로, 버리지 않고 뒤로 미룬다. 기관·위원·주제 분류는 모두 제목 키워드 자동.",
- "count": 1899,
+ "count": 1900,
  "items": [
+  {
+   "title": "작년 1인당 건보료 170만원 내고 200만원 혜택… 격차 역대 최대",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV2lQM1VtbXZKTjU2bG0xYm5XbjBjZllOcVliTzhiZURxcWt1VktoWUFMMXFzSkNqWnpxQk5mQTFZU1VUQUw2WUdJVjRnMzRXdEdMUUxBeWJFLXRhODM1a0Q5ZGsxOTRKT3NFOXo0dVlXeFF5OTNiTEdWdm5aWlFqUktndGlKcDFObjIwcUZIQQ?oc=5",
+   "date": "2026-11-30",
+   "source": "조선일보",
+   "score": 0,
+   "track": "소관사업",
+   "topic": "건강보험",
+   "agencies": [],
+   "members": [],
+   "first_seen": "2026-11-30",
+   "health": true
+  },
   {
    "title": "박지원 “기준 중위소득, 실측치와 30% 차…산정 과정 공개·개편해야” [2026 국감]",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kM2hNYmZGQ3JkbldTSVhUcDFsVTVCSk9rNXQ1QkttZUpuY0IxQlBFWlpVdEFPcnV6WXJqUmtpWXBKR1FhLXUtWC1NZ3hKbWdQRi1pRWVVaUwxQnhUcDJuSTRkcw?oc=5",
@@ -45,6 +58,33 @@
    "health": true
   },
   {
+   "title": "“몰라서 못 받는 사례 없어야”…청년 국민연금 보험료 지원 ‘신청주의’ 지적 [2026 국감]",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpcUlJZFhGX0NwZEY5V19JeHgwcUxIZS1NU3VUVks1Q29hUGhKMWVtMmlyVFlOZGdNQ01LWUdXbG1VNWJYTE14bmlfVzZBTVFzUHd4cU5Gel83bnY2WkY0Qml0NA?oc=5",
+   "date": "2026-11-29",
+   "source": "쿠키뉴스",
+   "score": 2,
+   "track": "국정감사",
+   "agencies": [],
+   "members": [],
+   "first_seen": "2026-11-30",
+   "health": true
+  },
+  {
+   "title": "항공기·선박 ‘무작위 표본 검역’ 도입…질병청, AI 유입 대비 제주공항 점검",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lVkVYLXlSZ2tEcE9lTVdxOC01VnNPUThIMjBEZTd2MG14Y1lCc0dmNVloaGRLSFRuQm1KTDhJUE9zUlRDU0c5eWRQRjhPTlNpeEVUQWtZM2NMYzZ2Y0pDVjM1MEx6X2tKSHRJd3RQMmc4UUNNb3lBLThR?oc=5",
+   "date": "2026-11-28",
+   "source": "https://www.medicalworldnews.co.kr/",
+   "score": 1,
+   "track": "소관사업",
+   "topic": "검역·해외유입",
+   "agencies": [
+    "질병관리청"
+   ],
+   "members": [],
+   "first_seen": "2026-11-30",
+   "health": true
+  },
+  {
    "title": "엔지티비 모바일 사이트, 기사상세페이지, 전남광주 광산구, 고혈압·당뇨병 등록관리사업 개편 !!",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44cjZUN19NS1lJSHp3UGZ4RHZvaGN2LXJIVU1FMzMzdWxrYjFwSDFTenY0dFdvdC1pMWVrQk1LNzJBbGdxWDBHOGRIbFhZQklCTjNrYVVHd3hXc0tDdW1rUjVKMA?oc=5",
    "date": "2026-11-27",
@@ -56,36 +96,6 @@
    "members": [],
    "first_seen": "2026-11-27",
    "health": false
-  },
-  {
-   "title": "질병관리청, '무작위 표본 검역조사' 법제화, 항공기·선박 검역 사각지대 줄인다",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1d2dDUGZaR3ZjN3ctVjJHalU1Q0xobjViUzRqbkdTQmxrRXNZckFVSXJfQTZRRjJvZkJWWV8xYklWRVdEUjl3VXZaeFBhU3d3cE5xUzdYQ3VvRFp0SEhCZEtqUXFNcFU?oc=5",
-   "date": "2026-11-27",
-   "source": "코리아방송",
-   "score": 1,
-   "track": "소관사업",
-   "topic": "검역·해외유입",
-   "agencies": [
-    "질병관리청"
-   ],
-   "members": [],
-   "first_seen": "2026-11-27",
-   "health": true
-  },
-  {
-   "title": "질병관리청, 27일 조류인플루엔자 인체감염증 유입 가능성에 대비 ‘검역 대응체계’ 점검",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zTHBPSVNObXdIeXpCdGI1NWplZzR6QzRWakxEaWdreTdocGZzUDZwak5ZUjBUblhuQTJWMy1MNjBKNjNka1BtdXg2blM1WVJzT2hsTnF1dnFrM2I3eFlxcDZKeFAwdml6MHZR?oc=5",
-   "date": "2026-11-27",
-   "source": "재활뉴스",
-   "score": 1,
-   "track": "소관사업",
-   "topic": "검역·해외유입",
-   "agencies": [
-    "질병관리청"
-   ],
-   "members": [],
-   "first_seen": "2026-11-27",
-   "health": true
   },
   {
    "title": "하루 여러 번 돌봄부터 병원동행까지…재가 지원 확대·내년 노인일자리 118만 개 모집",
@@ -108,21 +118,6 @@
    "score": 2,
    "track": "국정감사",
    "agencies": [],
-   "members": [],
-   "first_seen": "2026-11-28",
-   "health": true
-  },
-  {
-   "title": "질병관리청장, 제주공항 검역 현장 점검",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yejJqeFgzQVdPMkpYaUlPMU9qQUdUdjNTelEzQnJ4d3JRcExZUkI3cnRWWnBWdUVUQmtoekFnS2M5UVU4dG15TjBOMmNjdmh0bE5heUU0bDVKUXhFWklleUxnNmFyTVdKMWdsN9IBcEFVX3lxTFBPb1ZuejNSMlU4aTJpa292LUs3b0xxWjdIUUpEM1VvRGd6azhwWWxvZFU3TzVBcEx3RjdFR3p2M1BaYkdTa0lzb0hlTF9jbEFIT0dZUU50YW80UHpOSncxSzI2YnpCSDZ3QWQtek4tVV8?oc=5",
-   "date": "2026-11-27",
-   "source": "내외뉴스통신",
-   "score": 1,
-   "track": "소관사업",
-   "topic": "검역·해외유입",
-   "agencies": [
-    "질병관리청"
-   ],
    "members": [],
    "first_seen": "2026-11-28",
    "health": true
@@ -165,6 +160,18 @@
    "agencies": [],
    "members": [],
    "first_seen": "2026-11-30",
+   "health": true
+  },
+  {
+   "title": "\"성남시 장애인거주시설 폭행 사망, 시설장은 국감 피하려 입원 꼼수?\" |",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QZ0k4TFIyMUNxcHhya0daVVdKa1NUN1ZrSmxsZkVsd0FVU1l1cUdCNG1jUk5BbnlLd0hlVkNMekRxRTdwUGJSNE9lM2gyWGJRRTRPX3ZOQVo4NWpEOTJWU2FWdVNpQkEyODloSVB3?oc=5",
+   "date": "2026-11-27",
+   "source": "에이블뉴스",
+   "score": 2,
+   "track": "국정감사",
+   "agencies": [],
+   "members": [],
+   "first_seen": "2026-10-08",
    "health": true
   },
   {
@@ -893,6 +900,35 @@
    "health": true
   },
   {
+   "title": "이소희 '국민노후 수호법' 대표발의…\"연금공단 회전문 인사 방지\"",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObV9QNUdfUml2ZjdlWlg1ZFZCX1R6TDQ2aF9tUVJrMW9ya2I0ZHRHZ0V5ZXZpZzFxNUhwX1p6V0dtRHlWYml1bEJ4dGJMeWtxMUd0cFlGRXRoREpKQi16THk3Yjl4Tm1NV3pyTGZuSDJjOHhPR0FtZnVlcnBHSU92RUhB?oc=5",
+   "date": "2026-11-18",
+   "source": "아시아경제",
+   "score": 2,
+   "track": "",
+   "agencies": [
+    "국민연금공단"
+   ],
+   "members": [
+    "이소희"
+   ],
+   "first_seen": "2026-11-30",
+   "health": true
+  },
+  {
+   "title": "직구 건강식품 68%서 마약류·의약품 성분…\"구매 주의\"",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xck14anZVejM5dUhiWVR6ZG5iRHcxdFBqTjh2cDVncHJzcWlzU2N3V0FZajdtUVplM3cyNmplR3BId0RiN3JpbW94cXlab3pyejlzdg?oc=5",
+   "date": "2026-11-18",
+   "source": "바이오북미디어",
+   "score": 0,
+   "track": "소관사업",
+   "topic": "의약품·마약류",
+   "agencies": [],
+   "members": [],
+   "first_seen": "2026-11-30",
+   "health": true
+  },
+  {
    "title": "질병청, WHO 홍역 퇴치국가 13년 연속 인증…해외유입 환자 86명 발생",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9aZFJZN2Zsd1BzbHpSUGJHQS0xeWZ4eUFlOXZLTmctUGRWdGxoSlhkcVZFZy1YUEc1ekdOU2xLZUtDVW4xenBHaFBTMmNkRlI0a2dBSFNuYTdaczRHTzdqcG9QUQ?oc=5",
    "date": "2026-11-17",
@@ -930,21 +966,6 @@
    "members": [],
    "first_seen": "2026-11-16",
    "health": false
-  },
-  {
-   "title": "수능 앞두고 의약품 불법거래 유인…식약처, 온라인 게시물 571건 적발",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jSFlyVzNJdUJnSjYyWlJ6RTFPM2dVODdMYXdBa3otcmtPZHVOTm1CWVpSM3hVNjNHZURHLUFSRHRKWEtTc1Bpc090TldEaW83NFhDZkN6NmM3Z0JQRzg5emk2MlZCRHp2a1dQbHRB?oc=5",
-   "date": "2026-11-16",
-   "source": "간호사신문",
-   "score": 1,
-   "track": "소관사업",
-   "topic": "의약품·마약류",
-   "agencies": [
-    "식품의약품안전처"
-   ],
-   "members": [],
-   "first_seen": "2026-11-16",
-   "health": true
   },
   {
    "title": "국감서 지적한 지역 한약 산업 진입 물꼬…예산 10억원 반영으로 결실",
@@ -1426,18 +1447,6 @@
    ],
    "members": [],
    "first_seen": "2026-11-10",
-   "health": true
-  },
-  {
-   "title": "\"성남시 장애인거주시설 폭행 사망, 시설장은 국감 피하려 입원 꼼수?\" |",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QZ0k4TFIyMUNxcHhya0daVVdKa1NUN1ZrSmxsZkVsd0FVU1l1cUdCNG1jUk5BbnlLd0hlVkNMekRxRTdwUGJSNE9lM2gyWGJRRTRPX3ZOQVo4NWpEOTJWU2FWdVNpQkEyODloSVB3?oc=5",
-   "date": "2026-11-06",
-   "source": "에이블뉴스",
-   "score": 2,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-10-08",
    "health": true
   },
   {
