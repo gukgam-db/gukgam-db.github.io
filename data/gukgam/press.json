@@ -1,10 +1,24 @@
 {
- "updated": "2026-12-04",
- "updated_at": "2026-12-04 05:49",
+ "updated": "2026-12-05",
+ "updated_at": "2026-12-05 02:55",
  "window": "14d",
  "note": "구글 뉴스 검색 기반 최근 기사. 언론 보도 기준이며 의원실 보도자료 원문이 아님. track='국정감사'·'대정부질문'은 위원 이름·기관명에 '국정감사'를 붙여 검색해 제목에 국감이 들어간 기사. track='소관사업'은 제목에 국감이 없어도 국감 재료가 되는 소관 사업·통계 기사를 주제별로 따로 모은 것으로, 같은 보도자료 받아쓰기가 쌓이지 않게 주제당 5건·21일까지만 남긴다. health=false는 제목에 국감은 있으나 보건복지와 닿는 낱말·기관·위원이 없는 기사(다른 상임위·국감 일반)로, 버리지 않고 뒤로 미룬다. 기관·위원·주제 분류는 모두 제목 키워드 자동.",
- "count": 1830,
+ "count": 1831,
  "items": [
+  {
+   "title": "해남군, ‘내년 국·시비 3,901억 원 확보’… 박지원 국회의원 초청 정책 간담회",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uYkkwcFd5cmdVN2lLOHBWRTJocGdiaXVnQXJ3dV93b05TNktQV2xvQW1scDBRamdaYzNHWjR2NjZmM3JJUnlBdHltb2doT0x4TzgxZm5wRUFLNUpCRHk5bVE3Yk9zN3RhRGdpdA?oc=5",
+   "date": "2026-12-05",
+   "source": "호남타임즈",
+   "score": 2,
+   "track": "",
+   "agencies": [],
+   "members": [
+    "박지원"
+   ],
+   "first_seen": "2026-12-05",
+   "health": true
+  },
   {
    "title": "2027년 HPV 9가 백신 지원, 12~26세 여성 전체로 확대",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tc3BHWWh5bmtBMV84elpTTE80N0ZkREk5QVFHZFRrdmFZS0QwajMyYUVXQ1hKQnRpX1hxNXBaMVFpTEoyQXFWVnU5N0gta0hsazVpT0VaOWVXVHg5dGtlekVUMVc?oc=5",
@@ -31,6 +45,91 @@
    ],
    "members": [],
    "first_seen": "2026-12-04",
+   "health": true
+  },
+  {
+   "title": "독감 예방접종 전 심평원서 비용 확인하세요!",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iRmVONmFMSFVydDFnUTR5dFVHNVlUY19QbllOaTM1NGpaUjFzR1RYaGlFaUswV3ZCN0NkbHJzMlBXUnYzTXpvczNzTGVjWU9fRndTczMwYkpXUGV6aEtqYmxldF9KRUxQV0E?oc=5",
+   "date": "2026-12-04",
+   "source": "병원신문",
+   "score": 1,
+   "track": "소관사업",
+   "topic": "예방접종",
+   "agencies": [
+    "건강보험심사평가원"
+   ],
+   "members": [],
+   "first_seen": "2026-12-03",
+   "health": true
+  },
+  {
+   "title": "권칠승 의원, 18~26세 여성 HPV 백신 지원 확대…예산 362억원 반영",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jb0FZOGtlSUgzWTJpdml6bEZFQUxiTjYxWjJlREVoSGZBdHFVaUZzUHFBeE1XWks0MmN1OEZETXpvN0JaZWtTcF80VEI5WVM2ZXhZb0RRejUwUGRPcGhab284WXF0SHR6SmhhMlFQcWI?oc=5",
+   "date": "2026-12-04",
+   "source": "신아일보",
+   "score": 2,
+   "track": "",
+   "agencies": [],
+   "members": [
+    "권칠승"
+   ],
+   "first_seen": "2026-12-05",
+   "health": true
+  },
+  {
+   "title": "질병관리청, 국가예방접종에 7,530억 원 투입∙∙∙보건의료 연구는 삭감",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pY21WbzJ3U3dSTzItVDNmSmdObFBfY282QTR6UTVoekxRdW1GV3NyUlZuWVkydUpnUlRTXzhXc25IdVJzeVViYmZKYWJLc1FlbUJiaDd2M2dsaG9qeGotdVowRFpEcS1nS3YtMQ?oc=5",
+   "date": "2026-12-04",
+   "source": "바이오타임즈",
+   "score": 1,
+   "track": "소관사업",
+   "topic": "예방접종",
+   "agencies": [
+    "질병관리청"
+   ],
+   "members": [],
+   "first_seen": "2026-12-05",
+   "health": true
+  },
+  {
+   "title": "전공의 별도정원 ‘공정성-병원별 특혜’ 논란",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CTG9xX1ZVbVRWemhad3lPQXVieFd0RFNEWDlXNFpGcDZsYjY3cHpwZnlzVnhVSzBnV0lzeUNNbVZuamI5U2NFcW5GVXlRZzZNRENPR2JzUjJWaTFQRlEyQ2gwVQ?oc=5",
+   "date": "2026-12-04",
+   "source": "데일리메디",
+   "score": 0,
+   "track": "소관사업",
+   "topic": "의료인력",
+   "agencies": [],
+   "members": [],
+   "first_seen": "2026-12-05",
+   "health": true
+  },
+  {
+   "title": "왜 전국 요양원의 무려 63%가 노인을 묶는가?",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdnoxMk94TGR6R1d2WEU0bDNxemExUS1GOHh3VGpITzRndlh0VkZIbV8yaFpSRGpTMThiV3F3d21HZkY0Wm1McUMtVVI0SHFGRXVLSmoxVFVzdDltSEFCeFhadDUzbkdPQ2VVOFh3R0FCOWZXV1JuTkxtNVRueEZuNDVaSXhnRHhzRUE?oc=5",
+   "date": "2026-12-04",
+   "source": "OhmyNews",
+   "score": 0,
+   "track": "소관사업",
+   "topic": "돌봄·요양",
+   "agencies": [],
+   "members": [],
+   "first_seen": "2026-12-05",
+   "health": true
+  },
+  {
+   "title": "식약처 내년 예산 8850억 '역대 최대'…마약 대응·필수약 공급에 방점",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xMzVZanAwSUF0ZnZoMWpwWnQ5bjdLMzNVQ0ktNTZzRkNYMm9iYWs1aE15Sy13cW1ESmxxbFNFcEk1QlpYaXV1cDR4S0ozRVFiWi1JYk9QaWVNazYyelFvUWFEYjd6MkFJbXlJdTRUQjkxMHhR0gF0QVVfeXFMTjEzNVlqcDBJQXRmdmgxanBadDluN0szM1VDSS01NnNGQ1gyb2JhazVoTXlLLXdxbURKbHFsU0VwSTVCWlhpdXVwNHhLSjNFUWJaLUliT1BpZU1rNjJ6UW9RYURiN3oyQUlteUl1NFRCOTEweFE?oc=5",
+   "date": "2026-12-04",
+   "source": "청년의사",
+   "score": 1,
+   "track": "소관사업",
+   "topic": "의약품·마약류",
+   "agencies": [
+    "식품의약품안전처"
+   ],
+   "members": [],
+   "first_seen": "2026-12-05",
    "health": true
   },
   {
@@ -131,7 +230,7 @@
   },
   {
    "title": "서미화 국회의원, 장애인 자립지원 본사업 포함 2027년도 보건복지부 예산 1조 1,051억원 증액 이끌어",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nb3g4UGgxaU1WX2tGTGZ1aTc2SFg5RENMTXV1QlpJNWE4YmVyRkhMeWUxSGhWaGE5UkJNZmxPdmtFNU4yOFVOWXY2bXhLQzRxamVIUTNnYW94aUxTQnNCLTY4UngzY1FM0gFsQVVfeXFMTmNOOGZoNF9laW9zaVA2V3Rkb1FncDM4NVhVUG9TTG40TGlLaWtSYnAxR0lZU1FoTUFIb3VVRFRFUHV0NnBwSFZxX0lsYmVfcFR6MGVaXzdmb0lxZkRwZXhRUFpEVC1ETnVwRnZj?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jTjhmaDRfZWlvc2lQNld0ZG9RZ3AzODVYVVBvU0xuNExpS2lrUmJwMUdJWVNRaE1BSG91VURURVB1dDZwcEhWcV9JbGJlX3BUejBlWl83Zm9JcWZEcGV4UVBaRFQtRE51cEZ2Y9IBbEFVX3lxTE5jTjhmaDRfZWlvc2lQNld0ZG9RZ3AzODVYVVBvU0xuNExpS2lrUmJwMUdJWVNRaE1BSG91VURURVB1dDZwcEhWcV9JbGJlX3BUejBlWl83Zm9JcWZEcGV4UVBaRFQtRE51cEZ2Yw?oc=5",
    "date": "2026-12-03",
    "source": "글로컬타임스",
    "score": 2,
@@ -154,21 +253,6 @@
    "track": "소관사업",
    "topic": "예방접종",
    "agencies": [],
-   "members": [],
-   "first_seen": "2026-12-03",
-   "health": true
-  },
-  {
-   "title": "독감 예방접종 전 심평원서 비용 확인하세요!",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ENUNqeDJUb2E2R2RMVktJdzhIYlRVV0Nad0Jya2FSWGEwM1phdU5WTFNQY1BBR24yLWVvXzltc3gtTEh0cGhpajRYUVMtdTNHQm4xMnQ5Mjh2SHI5MXMyRzMxV1FnbFY2VFoxeE1wWTRla3FZTkHSAXZBVV95cUxPRDVDangyVG9hNkdkTFZLSXc4SGJUVVdDWndCcmthUlhhMDNaYXVOVkxTUGNQQUduMi1lb185bXN4LUxIdHBoaWo0WFFTLXUzR0JuMTJ0OTI4dkhyOTFzMkczMVdRZ2xWNlRaMXhNcFk0ZWtxWU5B?oc=5",
-   "date": "2026-12-03",
-   "source": "메디팜뉴스",
-   "score": 1,
-   "track": "소관사업",
-   "topic": "예방접종",
-   "agencies": [
-    "건강보험심사평가원"
-   ],
    "members": [],
    "first_seen": "2026-12-03",
    "health": true
@@ -269,17 +353,18 @@
    "health": true
   },
   {
-   "title": "독감 무료 접종 대상 확대했는데도…14세 접종률 38%",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qcUxNVl92d0dja3dqOHh1eWJQS3I0SjViVGdGQlJPVEdwUjNUbXI2YjlNTHF5OTR1NFRMU1V5empldWtNTEk0eW1xR1NXX1F4dmtTMzdpTGEtQQ?oc=5",
+   "title": "전진숙 의원, 국회 예산안등조정소위서 전남광주 국비 확보 통합특별시 첫 예산 역대 최대 14조8,998억 원",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9wUHV4R2VRQVJyei0tRmFtazZLUFRya1B3QndDS3dYREcyajlaSFZUdzZQb05zNXZpU0p5ckktR3FwaVdf?oc=5",
    "date": "2026-12-03",
-   "source": "한국경제",
-   "score": 0,
-   "track": "소관사업",
-   "topic": "예방접종",
+   "source": "일등방송",
+   "score": 2,
+   "track": "",
    "agencies": [],
-   "members": [],
-   "first_seen": "2026-12-04",
-   "health": false
+   "members": [
+    "전진숙"
+   ],
+   "first_seen": "2026-12-05",
+   "health": true
   },
   {
    "title": "국감장에 등장한 콘돔, HIV의 진실",
@@ -409,8 +494,21 @@
    "health": true
   },
   {
+   "title": "복귀 전공의 늘자 예산 부족…이달 수련수당 40% 삭감",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZR1ZobXVzOHhwbU1meTJ5a2RLWGN1cEVaeWlQYW1acU03emI2dE9TbTlyaXlOX1h6cm1qYkh0aEQ4T3ZhN09KdWVYS29hblRZYUtBR09FS1Q1N3IwUnpHWUpMMS1HajNNZS03aGtDOElBUW5hUmfSAWZBVV95cUxNODZfZF9rMXJKVGRWcTlfMkRnQVNkLWdxR0JGeDlWWkZTR2JVRFpNNTE1c0JLU05pdHU4ZmdKM0h6ZXR2WTJkazQ1LWd2SkJnREp2VUIzaWZsY1IwMXNJZ3NobzNzSGc?oc=5",
+   "date": "2026-12-02",
+   "source": "동아일보",
+   "score": 0,
+   "track": "소관사업",
+   "topic": "의료인력",
+   "agencies": [],
+   "members": [],
+   "first_seen": "2026-12-05",
+   "health": true
+  },
+  {
    "title": "“취약지 병원 살리고 응급의료 정상화”…3선 이만희 복지위원장의 구상",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pcnN5QXdsOVhEWl9nbG9RTVNFenRXU3NmZkx0QUdBQ09DRlJhM0V1TzNVTDBTNXoyRE9kdWhLNWgxSkozODVuNDI1UmppS2hXQ05WU1laczJucmRWeVAzWFJfOFZZWVZjOG5zSm9DMW9qWW1JcHfSAXZBVV95cUxPaXJzeUF3bDlYRFpfZ2xvUU1TRXp0V1NzZmZMdEFHQUNPQ0ZSYTNFdU8zVUwwUzV6MkRPZHVoSzVoMUpKMzg1bjQyNVJqaUtoV0NOVlNZWnMybnJkVnlQM1hSXzhWWVlWYzhuc0pvQzFvalltSXB3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLNmtlS2FnWFpJVi1vbXZCYk9jTV9DbUhBYmFhak04SUQ2VXZaTUI2TnhIN3JEdGtRRFhGejdPT0xTR0NZZlZBMWNXRTl5VVRxWVpZTndJc1phZDYtWmc0LTB1amVKSm5ILTJHQUFzNXVkd9IBdkFVX3lxTE9pcnN5QXdsOVhEWl9nbG9RTVNFenRXU3NmZkx0QUdBQ09DRlJhM0V1TzNVTDBTNXoyRE9kdWhLNWgxSkozODVuNDI1UmppS2hXQ05WU1laczJucmRWeVAzWFJfOFZZWVZjOG5zSm9DMW9qWW1JcHc?oc=5",
    "date": "2026-12-01",
    "source": "코리아헬스로그",
    "score": 3,
@@ -452,7 +550,7 @@
   },
   {
    "title": "[전북. 박지원 의원, 11월 의정활동 결산…‘민생입법·예산소위·국감 우수의원’ 맹활약]",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9EQWdYQ2hHa0dnRkhUdEhxZXZTRnl3UUducDR6bkNfdWNjWW9UOWxxaXI5ZXF6Yzh3NFJIaGlOWlBubTYtREdCdF9OTWFoZE9USlZCS2NFVDQ0cU40VlFKcWtJcC1QTTVtTUlUaUxBQ3UwTjd3NzRB0gF3QVVfeXFMT0RBZ1hDaEdrR2dGSFR0SHFldlNGeXdRR25wNHpuQ191Y2NZb1Q5bHFpcjllcXpjOHc0UkhoaU5aUG5tNi1ER0J0X05NYWhkT1RKVkJLY0VUNDRxTjRWUUpxa0lwLVBNNW1NSVRpTEFDdTBON3c3NEE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5Mkk4ajk1dTRSU1U4MWZ1NnlFQy1RTTVhMGlNcnlfeThLa3RhSW1DTWN4dmNvTENYLTNMNkg3YWJTR2Z6cWFqUGswSmtuOE9ZaFM0MUZXalN3WGJKVHNLMnVTdzVmOG03NktnbFpLeDcwWHPSAXdBVV95cUxPREFnWENoR2tHZ0ZIVHRIcWV2U0Z5d1FHbnA0em5DX3VjY1lvVDlscWlyOWVxemM4dzRSSGhpTlpQbm02LURHQnRfTk1haGRPVEpWQktjRVQ0NHFONFZRSnFrSXAtUE01bU1JVGlMQUN1ME43dzc0QQ?oc=5",
    "date": "2026-12-01",
    "source": "한국시민기자협회 뉴스포털1",
    "score": 3,
@@ -579,19 +677,6 @@
    "score": 0,
    "track": "소관사업",
    "topic": "연금",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-12-01",
-   "health": true
-  },
-  {
-   "title": "노인장기요양보험 등급제 개편 시급…치매·독거노인 돌봄 사각지대 해소해야",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5PcUZwRDBoU1ItakFLdktDc3gydVF0UVpQN1ZnRk5penBZM2M1SmdJN1dSMGF1Vkh3alVkR0kwa1JrZGwwRDRqbFRVUmx1M0VxczNJTjkyS3ZNeDhLSXF3VTh2SktJU2tUbEZZcFVFOXB0dw?oc=5",
-   "date": "2026-11-30",
-   "source": "진주인터넷뉴스",
-   "score": 0,
-   "track": "소관사업",
-   "topic": "돌봄·요양",
    "agencies": [],
    "members": [],
    "first_seen": "2026-12-01",
@@ -836,19 +921,6 @@
    "health": true
   },
   {
-   "title": "휴온스, 마약류 취급 보고 지연…업무정지 3일 처분",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xSE1EcnZTTXhJN3UtRzVmZkQ4SDRzdHVlbGtkTlVCMGRDTjRJdk9YdTk1WTl6YXk1b0N4cElUbGQ1WHVlMmZXdnJjNWo3ZUVyVFRfQ3B5Z2pMUTZlU1ZXeWpoTDE1N1pHQUdrSg?oc=5",
-   "date": "2026-11-24",
-   "source": "약사공론",
-   "score": 0,
-   "track": "소관사업",
-   "topic": "의약품·마약류",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-11-24",
-   "health": true
-  },
-  {
    "title": "국감서 제기된 'CT·MRI 공동활용제 폐지', 복지부 입장은…",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90V2E0SENZZXlYNUNLQ0tJdW9uaHpKUlFTbFRPcmtZMjYyaDZuT1JxUG42TlVoVHI5WFBsTnI4Q3JfajZ4dGs4UUdXaHBSMUNfTUxTY1V1czhDUWdhdHNJUFdCaG5FUzlrSWY0TTNrWHhVZUFtMUxV0gF8QVVfeXFMUDVQd2ZBMkVrS1MzSXZHbTFGM1RUVGMzaURIT1Nka0dkTkFsaGpYZkRxZ25QT3R0LThCTzZlX0JqVjhXZWZrRHNiaHUtam45TVp4cG5ZdU5oRnJqXzNKdW9EUnRVY1VocEZRTlM3ZFp0ZDJVOXF3SUQxbUhINA?oc=5",
    "date": "2026-11-24",
@@ -858,19 +930,6 @@
    "agencies": [
     "보건복지부"
    ],
-   "members": [],
-   "first_seen": "2026-11-25",
-   "health": true
-  },
-  {
-   "title": "수도권·지방 전공의 ‘5대5’ 진통…부실수련 우려",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9OZ1ZtY0ZuV3FNQ0p1Z3RaNEYwUFBMUFM5VzA3VEdTOHFGb2t4STl6ZEV2OXJnZUJiMFoyNFkyRHV2RmEzZkVOR2txdzJ6Sm1icmJYNkF2ckdRYkhWV3hyUGp0SQ?oc=5",
-   "date": "2026-11-24",
-   "source": "데일리메디",
-   "score": 0,
-   "track": "소관사업",
-   "topic": "의료인력",
-   "agencies": [],
    "members": [],
    "first_seen": "2026-11-25",
    "health": true
@@ -1158,21 +1217,6 @@
    "health": true
   },
   {
-   "title": "부실 수련병원 솎아낸다…복지부, 2028년 전공의 정원 배정부터 '퇴출' 검토",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkTTdER1lxZXFFcy1yVnVvQ19YRVRnUDduVllrNTJscnlnYnZyVEozSVNIOVo5dUFXdERxYVJWMWJqVjB6Y1dvUGw2SFNRbS1LR0kyQQ?oc=5",
-   "date": "2026-11-19",
-   "source": "MEDI:GATE NEWS",
-   "score": 1,
-   "track": "소관사업",
-   "topic": "의료인력",
-   "agencies": [
-    "보건복지부"
-   ],
-   "members": [],
-   "first_seen": "2026-11-20",
-   "health": true
-  },
-  {
    "title": "이소희, 연금·건보공단 임원에 정치 이력 결격사유 신설 추진",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tN2VkTG5oY3J5NkdtWEdUZmJwTWJTOEtVV1ItaURxTERZS1hETnhTclIzRlRQWW1JRFMtMkprR1JCYUpGUUdEQjF2Y2plQnVxMjJhYUtvdHlGQ1N0c0E?oc=5",
    "date": "2026-11-18",
@@ -1442,19 +1486,6 @@
    "source": "의학신문",
    "score": 2,
    "track": "",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-11-14",
-   "health": true
-  },
-  {
-   "title": "野, \"감염병 전담병원·방역물자 대비 '구멍'…국회·국민 기만하는 깜깜이 목표 축소\" 질타",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6VkFPQVFicExvdU9aZmtCVXphcnBxN09mTFEwd0JBZ0RFY25lRGtWSEtDV2FicVJVa2R0MjN2Y3oyRnRQcUtzSjZCNm1xeHdGR1JJUmxoUmNCT2VBQktoZlowalFPcEstMmh5WTNDUjM?oc=5",
-   "date": "2026-11-13",
-   "source": "데일리메디팜",
-   "score": 0,
-   "track": "소관사업",
-   "topic": "감염병 대응",
    "agencies": [],
    "members": [],
    "first_seen": "2026-11-14",
@@ -23660,18 +23691,6 @@
    "members": [],
    "first_seen": "2026-10-17",
    "health": false
-  },
-  {
-   "title": "[미리보는 국감] 복지위, 연금·미프진·창고형 약국 '쟁점'",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kRXRVM2VjaHhXSktES3ozSmZDelZFeTMtZkFkaktnbnFUUUw3Yi05MTRvMnRzTkZnaC0zWjBHcW9NT0hkLTkycHdJWU91aDZDOU91SUlWWHdLdFN1?oc=5",
-   "date": "2026-10-05",
-   "source": "뉴스핌",
-   "score": 2,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-10-05",
-   "health": true
   },
   {
    "title": "[아주사설│기본·원칙·상식] 李 정부 2년차 국감 … 국정 바로 잡는 기회돼야",
