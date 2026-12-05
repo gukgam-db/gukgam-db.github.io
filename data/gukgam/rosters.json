@@ -1379,7 +1379,7 @@
     "2021-10-20"
    ],
    "count": 23,
-   "party_known": 23,
+   "party_known": 22,
    "members": [
     {
      "name": "김민석",
@@ -1515,10 +1515,10 @@
     },
     {
      "name": "고민정",
-     "party": "더불어민주당",
-     "elecd": "서울 광진구을",
-     "rlct": "재선",
-     "photo": "https://www.assembly.go.kr/static/portal/img/openassm/new/d0dbd25d7bc04abdbf2775200feacebb.jpg",
+     "party": "",
+     "elecd": "",
+     "rlct": "",
+     "photo": "",
      "turns": 159,
      "days": 7,
      "chair": false,
