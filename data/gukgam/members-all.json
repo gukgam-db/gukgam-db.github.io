@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "committee": "보건복지위원회",
  "note": "보건복지위원회 소속 이력이 있는 역대 의원 — 열린국회정보 ALLNAMEMBER. 어느 대수에 소속이었는지는 API가 주지 않아 국감 회의록 발언으로 연도를 가른다.",
  "items": [
@@ -157,6 +157,17 @@
    "rlct": "초선",
    "eras": "제17대",
    "photo": "https://www.assembly.go.kr/static/portal/img/openassm/TOM5642Y.jpg"
+  },
+  {
+   "name": "고민정",
+   "hanja": "高旼廷",
+   "party": "더불어민주당",
+   "parties": "더불어민주당/더불어민주당",
+   "elecd": "서울 광진구을",
+   "rlct": "재선",
+   "eras": "제21대, 제22대",
+   "photo": "https://www.assembly.go.kr/static/portal/img/openassm/new/d0dbd25d7bc04abdbf2775200feacebb.jpg",
+   "lookup": "by_name"
   },
   {
    "name": "고영인",

@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-05",
- "updated_at": "2026-12-05 11:44",
+ "updated": "2026-12-06",
+ "updated_at": "2026-12-06 02:57",
  "window": "14d",
  "note": "구글 뉴스 검색 기반 최근 기사. 언론 보도 기준이며 의원실 보도자료 원문이 아님. track='국정감사'·'대정부질문'은 위원 이름·기관명에 '국정감사'를 붙여 검색해 제목에 국감이 들어간 기사. track='소관사업'은 제목에 국감이 없어도 국감 재료가 되는 소관 사업·통계 기사를 주제별로 따로 모은 것으로, 같은 보도자료 받아쓰기가 쌓이지 않게 주제당 5건·21일까지만 남긴다. health=false는 제목에 국감은 있으나 보건복지와 닿는 낱말·기관·위원이 없는 기사(다른 상임위·국감 일반)로, 버리지 않고 뒤로 미룬다. 기관·위원·주제 분류는 모두 제목 키워드 자동.",
- "count": 1832,
+ "count": 1818,
  "items": [
   {
    "title": "해남군, ‘내년 국·시비 3,901억 원 확보’… 박지원 국회의원 초청 정책 간담회",
@@ -33,6 +33,19 @@
    "health": true
   },
   {
+   "title": "필수의료 최후의 보루 '내과'마저 무너진다…검체검사 수가 인하에 돌리는 전공의들",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55SXV4WFhWb1RoRkFlaVBZN3pzeFppaFhoVDZsUUlRMUxhaG51RW9ic0M1QUNUM2RfeWE2YWttNzJXS2xrcVJ0UUU4bmdhZkZFaVlBUDluOA?oc=5",
+   "date": "2026-12-05",
+   "source": "MEDI:GATE NEWS",
+   "score": 0,
+   "track": "소관사업",
+   "topic": "의료인력",
+   "agencies": [],
+   "members": [],
+   "first_seen": "2026-12-06",
+   "health": true
+  },
+  {
    "title": "2027년 HPV 9가 백신 지원, 12~26세 여성 전체로 확대",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tc3BHWWh5bmtBMV84elpTTE80N0ZkREk5QVFHZFRrdmFZS0QwajMyYUVXQ1hKQnRpX1hxNXBaMVFpTEoyQXFWVnU5N0gta0hsazVpT0VaOWVXVHg5dGtlekVUMVc?oc=5",
    "date": "2026-12-04",
@@ -47,7 +60,7 @@
   },
   {
    "title": "질병청 내년 예산 1조 4,808억원 확정…백신·팬데믹 대비에 무게",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wLWdBNm9CREVMWGp1LTd3eEFtNGM1bzBOc1k0dlB0czJoR1VxYk95aEt2Zzd5NDdKcHB2VFVGWFlSMEtXMjZTUi1LczNrS0g3THRsVnNCaGRuSl9yQW5zWnRPOXlPRDlYRVE3T1hlTmVoZGp1MkxyUVJ3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LelcwR1JxTW1YOHh1WEZ0TEstbnpVVlZxZ2YzbTZfOHFJNWMtNUdrSV91ZUxjTktzb3FKTmlLRHZBZHc0Q0tLVjc4cWhXUFlhUlJYdWU1RkRQTFliTTdKQnlEbVFNNlZqd0ZfZ0pDUEk?oc=5",
    "date": "2026-12-04",
    "source": "https://www.medicalworldnews.co.kr/",
    "score": 1,
@@ -147,8 +160,8 @@
   },
   {
    "title": "[스코어보드대상]이소희 \"국감은 질의로 안 끝나…국민 삶 변화 확인할 것\"",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUb3dkaEZJV0JWZmdhdWk2M1JDSmVTaVAtM0JicWh5UjNrSDdCRkR3RUw5eGpXclpkdS03R3U5ejNnUEVtNDNBanZ3c2V1a05TdUgxQ3ZWaEhfOW9mSzZrTUd3b3VnOGNNMVV6RXpPMDktZ9IBckFVX3lxTFBUb3dkaEZJV0JWZmdhdWk2M1JDSmVTaVAtM0JicWh5UjNrSDdCRkR3RUw5eGpXclpkdS03R3U5ejNnUEVtNDNBanZ3c2V1a05TdUgxQ3ZWaEhfOW9mSzZrTUd3b3VnOGNNMVV6RXpPMDktZw?oc=5",
-   "date": "2026-12-03",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jeFBWSzR6djdSd0JyUzlKaDhORUl0S2Frd3NPQWkxa2QxaXpoaEdvTXVQOUlGY2lqNUZUenZ0WENNenp2OUN3cHdub3BMaFNHQVJlLVI1S1NfMkN5VHBpV2ZQRTZyZlhpVm1COdIBckFVX3lxTFBUb3dkaEZJV0JWZmdhdWk2M1JDSmVTaVAtM0JicWh5UjNrSDdCRkR3RUw5eGpXclpkdS03R3U5ejNnUEVtNDNBanZ3c2V1a05TdUgxQ3ZWaEhfOW9mSzZrTUd3b3VnOGNNMVV6RXpPMDktZw?oc=5",
+   "date": "2026-12-04",
    "source": "머니투데이",
    "score": 3,
    "track": "국정감사",
@@ -177,7 +190,7 @@
   },
   {
    "title": "정쟁·'쇼츠 국감' 속에서도 빛난 정책질의…국감 본령 지킨 24인",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KQm5pcGFOT3hOZ3VRMk9hSGRVRFB0bFdha1JUTzBySkU2aElfU0s3U2ZfeHpIdnBsUTljZmZzNHhxckUwQVBCS3FsTklPZkZLcjEyNEZiZVZSOUtTRGhjN25fRlc1RlpzWkpHUVlEREFid9IBckFVX3lxTE5KQm5pcGFOT3hOZ3VRMk9hSGRVRFB0bFdha1JUTzBySkU2aElfU0s3U2ZfeHpIdnBsUTljZmZzNHhxckUwQVBCS3FsTklPZkZLcjEyNEZiZVZSOUtTRGhjN25fRlc1RlpzWkpHUVlEREFidw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tS3pGenN5Y0VDZ0oxcVBLTlBpczRRSXhDM3FlX1hYNXQtQkVXckNXZVA3RHdrSWR0dldfRU52WEVUNzctUGlNYzNJWUl5ZzI0Ymg3WlZxV2Q4cnZjUm5QMHhBcnZrOVRtTy1xdtIBckFVX3lxTE5KQm5pcGFOT3hOZ3VRMk9hSGRVRFB0bFdha1JUTzBySkU2aElfU0s3U2ZfeHpIdnBsUTljZmZzNHhxckUwQVBCS3FsTklPZkZLcjEyNEZiZVZSOUtTRGhjN25fRlc1RlpzWkpHUVlEREFidw?oc=5",
    "date": "2026-12-03",
    "source": "머니투데이",
    "score": 2,
@@ -760,18 +773,16 @@
    "health": false
   },
   {
-   "title": "항공기·선박 ‘무작위 표본 검역’ 도입…질병청, AI 유입 대비 제주공항 점검",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lVkVYLXlSZ2tEcE9lTVdxOC01VnNPUThIMjBEZTd2MG14Y1lCc0dmNVloaGRLSFRuQm1KTDhJUE9zUlRDU0c5eWRQRjhPTlNpeEVUQWtZM2NMYzZ2Y0pDVjM1MEx6X2tKSHRJd3RQMmc4UUNNb3lBLThR?oc=5",
-   "date": "2026-11-28",
-   "source": "https://www.medicalworldnews.co.kr/",
-   "score": 1,
+   "title": "중국발 항공기 63.6% 제주공항, 조류인플루엔자 인체감염증 유입 차단 검역 강화",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tUUVfZHdaM2RFQWFzWG9VSGg4UzNsY3pzOXQtYU1xWDNfYmNUVnZwcmtHVDNpYzNPQ2JQRl9HdTF6QTBiODg5OVIzZUlLbjZ3VGpCRkdpdG1BR21MUnI5ejY0a0N2MWhMYUHSAW5BVV95cUxPUkY4UUVPYUUxaDZXa1Z0OC1kV3dTNlNiRTJNOHN4bng0MnNGMU9jZjU5b2tqcE00bEpaUUxmU2cydjBlYkZYMTN2eEU0RkNDbW8wMlU5dXlHM2JrVy1sY2FveE9HV1hVem1EZDhxQQ?oc=5",
+   "date": "2026-11-29",
+   "source": "제주뉴스",
+   "score": 0,
    "track": "소관사업",
    "topic": "검역·해외유입",
-   "agencies": [
-    "질병관리청"
-   ],
+   "agencies": [],
    "members": [],
-   "first_seen": "2026-11-30",
+   "first_seen": "2026-12-06",
    "health": true
   },
   {
@@ -852,6 +863,36 @@
    "health": true
   },
   {
+   "title": "질병청, 조류인플루엔자 인체감염 대비...제주공항 검역체계 점검",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9jRjMwVi1FMzVZTENVWGNMTWZDcHo1M0RQWHV3cFJXbTE1WXdYeTRjMVNVREVNb2xDSllEankycTRBeUo3SGxTTkZYMGZ0VHBnVUdKZlk0emLSAWhBVV95cUxQUXhCV2hVRlFtaldBb0N6bU9Cem9mTUxSZktNRmNJQjlFbzl6RGR6RFM5YWZfTVBLR25YbVNxTnp0WjZiYUY1QVF6eHZYWWtEcXE4SHg1dlByaGJyRjVUTzF6T053ZHdsbQ?oc=5",
+   "date": "2026-11-27",
+   "source": "매일안전신문",
+   "score": 1,
+   "track": "소관사업",
+   "topic": "검역·해외유입",
+   "agencies": [
+    "질병관리청"
+   ],
+   "members": [],
+   "first_seen": "2026-12-06",
+   "health": true
+  },
+  {
+   "title": "질병관리청, '무작위 표본 검역조사' 법제화, 항공기·선박 검역 사각지대 줄인다",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tbG1ORUU0aWREcDZkV0s4ZzluWjRsWDRvOE4ySHdMTUIxYVhlenRfWUdLTmM3MnZMNExjV0NVSFNMakRnemx3MC1rZ2ZmQlozWF9TbkRLVTAxMVg0WGdxSGV1cw?oc=5",
+   "date": "2026-11-27",
+   "source": "와이뉴스",
+   "score": 1,
+   "track": "소관사업",
+   "topic": "검역·해외유입",
+   "agencies": [
+    "질병관리청"
+   ],
+   "members": [],
+   "first_seen": "2026-12-06",
+   "health": true
+  },
+  {
    "title": "“일 잘하는 국회의원 누구?” 6084명에 물었더니…현역 한동훈·역대 박지원, 더 많았던 답은 ‘없다’",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWWDNaSjliUjlpd3lLMHRNN2wxTVRyYWpBaEtwckxkSHRNVjVvYjRnMm9xZHBGRjMwTU1Pc29Gc0puV1o5NnJBV3EtRGdiZXRFTTVlQm90SlhTMm0wUXNxRThGcTI2dkxJdkh0Nw?oc=5",
    "date": "2026-11-26",
@@ -901,19 +942,6 @@
    "score": 0,
    "track": "소관사업",
    "topic": "건강보험",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-11-25",
-   "health": true
-  },
-  {
-   "title": "대구·경북 전공의 630명 모집…레지던트 경북대병원 66명 최다",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DTlFOUEN1THlqY2lNMVU1b1p3N2N0eDlwUmJRZTFpd29rbmZvT2xjMDJjVjBmR2RBSzdLRGJNbXFRMzZDdmpRTW9vMkxRZS1UMlJFTllsbzRYbEgxMlhz?oc=5",
-   "date": "2026-11-25",
-   "source": "뉴스1",
-   "score": 0,
-   "track": "소관사업",
-   "topic": "의료인력",
    "agencies": [],
    "members": [],
    "first_seen": "2026-11-25",
@@ -23113,68 +23141,6 @@
    "health": true
   },
   {
-   "title": "약배송ㆍ미프진부터 의료ㆍ약료일원화까지, 보건복지위 국정감사 쟁점 윤곽",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pcTQ4TFZHSVJYQm5HMGRYNGFnVHB0YTRQRDBnZEF1QnA1QmlhX21EdU5MT01rdDRxbFBGS1djcWtPMDVOTG1RSjNaZkFselhRLVRuVVFVVUVWaUVkVGhLUUdjN0NYdW1S?oc=5",
-   "date": "2026-10-06",
-   "source": "의약뉴스",
-   "score": 2,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-10-06",
-   "health": true
-  },
-  {
-   "title": "복지위 국감 내일 개막…의료개혁·약배송·미프진 공방 예고",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtOVhRcnRid1ZZZmxQZDUxbE0ycS1BUVBqSXY4Zl91aTBQc2hMWlZsdEFKYkJZXy01VThIcWZ1ZFhYWm51WDdHLV90bTlGODRyVWF1aGNUUlYyWWJHRWlyM1Z6MjB5dkkzU21Z?oc=5",
-   "date": "2026-10-06",
-   "source": "뉴스저널리즘",
-   "score": 2,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-10-06",
-   "health": true
-  },
-  {
-   "title": "[국감 돋보기] 미프진·마운자로·ECM…제약·바이오 ‘검증대’",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03OWxGcUx1cDdJbmdSSTNyenZPOWk3WlVUbHZldGRJMHZ6TGh5NTJpM0duU1RQeFBBMzNrUXo5VDVhUUNvWi1YUWZDY2RPV3BuMmlXSUNyQVQ3TV9kblV5MmFVdFl4RENMRlhn0gFvQVVfeXFMUDZDRVlVTzRSTmwzYWJDZWlTc3NpVV9MNFhxVDRnU3RhbV9lTUJyVVg2b3pSVlVqQkZjVnp3M0lIMkxKNEViSTRzcXlaTDdYd2Jqb09LLWZ2VHpUbXNZcEFEdHo3YjRzMzZ5VkNlS1NV?oc=5",
-   "date": "2026-10-06",
-   "source": "한스경제",
-   "score": 2,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-10-06",
-   "health": true
-  },
-  {
-   "title": "'김제신문' 박지원 국회의원 국정감사 현장(1)",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8ycEY4Wm92VUpKMlZOejhCeVNzbmxFV1RybDZBVFRINFJRbk1pRWJWNTYyMWp6WTNPYXE4VXpTOHJTOEV2S2xiOEM2RHFPY1QtMF9mNHl4Zjk?oc=5",
-   "date": "2026-10-06",
-   "source": "서울로컬뉴스",
-   "score": 3,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [
-    "박지원"
-   ],
-   "first_seen": "2026-10-06",
-   "health": true
-  },
-  {
-   "title": "국정감사 앞두고 '교차고용 방지법' 다시 소환",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41YUZfY3R4ckRYUWpwaVNTNUNOQ3Y0d3gwSnJOd0thc0NWOEwxUVc1X0hXeGNRaHRacFNFNHc3STZqcnA4M3FmX2g0UEFROExJNWoyRlI2TkEybDlLYXptM0NPOEpjZWZDbDYzZA?oc=5",
-   "date": "2026-10-06",
-   "source": "약사공론",
-   "score": 2,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-10-06",
-   "health": false
-  },
-  {
    "title": "[2026 국정감사] 복지위 국감, 연금개혁·미프진·창고형 약국 격돌 예고",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lUUxzUUlabUtISXo0YzRxV3ZsdnlMVktJczBGeVFvUUdVVTctMXhCNll5SUZrN0lXeUVOWlFhal9jamNlLVVYWjB3Yl9FcUpZS2I1c2MwQUfSAVhBVV95cUxOZVFMc1FJWm1LSEl6NGM0cVd2bHZ5TFZLSXMwRnlRb1FHVVU3LTF4QjZZeUlGazdJV3lFTlpRYWpfY2pjZS1VWFowd2JfRXFKWUtiNXNjMEFH?oc=5",
    "date": "2026-10-06",
@@ -23705,122 +23671,6 @@
    "health": false
   },
   {
-   "title": "[아주사설│기본·원칙·상식] 李 정부 2년차 국감 … 국정 바로 잡는 기회돼야",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBlTHhqYWVidDllbHZTeUstRmJPS3VyRFQwdWpDSThORWt2SnBQSUt1VXJ4dy1hVm1Oc1Z0Mkwyd05lYk95WDZvc0VXZm5pa285QXFjOE9HS3DSAVhBVV95cUxQZUx4amFlYnQ5ZWx2U3lLLUZiT0t1ckRUMHVqQ0k4TkVrdkpwUElLdVVyeHctYVZtTnNWdDJMMndOZWJPeVg2b3NFV2ZuaWtvOUFxYzhPR0tw?oc=5",
-   "date": "2026-10-05",
-   "source": "아주경제",
-   "score": 2,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-10-06",
-   "health": false
-  },
-  {
-   "title": "국정감사 22일간 '대장정'...여야 ‘극한 대립’ 속 '쟁점 테이블' 오를 '전북 현안'과 지역 국회의원들 '시험대' 오른 이유",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RN1ZmVEpxWE5FS1pNS21KTXZ0R3NrbXIyYzZPX3JEYU1IdGlVSzk5LU81d2FEZVRCanducmxGdDlsSnFvcDF4U2t1ODFwLXhXZ0RYaTJocHhhd1JUS2loZmpTc2ZHOG8?oc=5",
-   "date": "2026-10-05",
-   "source": "전북의소리",
-   "score": 2,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-10-06",
-   "health": false
-  },
-  {
-   "title": "[ZD브리핑] 'AI 페스타 26' 개막…국감·삼성전자 실적도 주목",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCNFFCRV9RRjBtSVBaNHgxdXp2QmpsV1BjQjdYMVkwc2tIeDBhVkpGN3pidmZMb0VpbkwxYjZIUnFvdjZ4b1BVX2FYSGtNYWdCX1FSNVBR?oc=5",
-   "date": "2026-10-05",
-   "source": "지디넷코리아",
-   "score": 2,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-10-06",
-   "health": false
-  },
-  {
-   "title": "[국감이 묻는다 ⑩] 제네릭 약가 45% 첫 국감…증인 빠진 제넨셀 공방",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJUzRibjFVN0w0Ujc1VEFvTkFUek15M3hOcHktbGNESVplVW5lUXBjVFg2NXFEbWNjMXNpdGNEd0JuUVo3TWVxcFM4M3A4QkpLbEl1SkVOdDctS2ROTG1rM0t3VmN5UHM?oc=5",
-   "date": "2026-10-05",
-   "source": "자본시장뉴스",
-   "score": 2,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-10-06",
-   "health": true
-  },
-  {
-   "title": "약가 개편 시행 후 첫 국감···제약바이오 현안 집중 점검",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wVVlqYkppWXRjajlQbjd0dFJfRVJzYUNadzRyU1E1RUJIOWgzcUVsdnMwUGM0ZXBOX3NPWUlpTnA2UzdIUDhZU2pNZU5ncThwR3dIaUNwa0NxRHBxcDlmWTJkMm9pSE5fTUE?oc=5",
-   "date": "2026-10-05",
-   "source": "서울파이낸스",
-   "score": 2,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-10-06",
-   "health": true
-  },
-  {
-   "title": "민주, 조 대법원장에 \"국감 나오라\"…박지원 \"대선 후보 노리나\"",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HQmRPRVJnOTExNXNaWG9lMWZDSFVJM3ZlbDBCWElwZzZERVJtN3lzVTNoOGRrT0xCdVFNQTVDRjBsUThiRHhLaG5sR1R3c1hCUTZfYg?oc=5",
-   "date": "2026-10-05",
-   "source": "JTBC",
-   "score": 3,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [
-    "박지원"
-   ],
-   "first_seen": "2026-10-06",
-   "health": true
-  },
-  {
-   "title": "\"조희대 대법원장, 닥치고 국감 증인 출석하라\" 박지원 의원“사법부 독립이 방패인가”",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYZjM2dGxvdzJjS1huZ0t3X3E2N2FDUUFlLW5UcmJwUUhWek12R1NNalo3SWVDQlRfLXJnbTgyZDAxV01VYkh3emhjUml4ZERHYVgyVGVPS1MzMk1EdmNqdVhWLUIyVE10TEtwSQ?oc=5",
-   "date": "2026-10-05",
-   "source": "광주in",
-   "score": 3,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [
-    "박지원"
-   ],
-   "first_seen": "2026-10-06",
-   "health": true
-  },
-  {
-   "title": "박지원 \"조희대 사법부, 계엄 합법 전제 회의…국감 증인 출석해야\"",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yZl8tLTlvT2V4TG9TU1BJRUJEV3V0OXUwa1kyOVhmSDJ4R3MyUE9GNW85RV9nZmNrT01tUTh5Ry16Q25obTRTRk5ocHRpR2RZWnBFdmt1WUJ0SkF2blRvcWZLQXc?oc=5",
-   "date": "2026-10-05",
-   "source": "뉴스1",
-   "score": 3,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [
-    "박지원"
-   ],
-   "first_seen": "2026-10-06",
-   "health": true
-  },
-  {
-   "title": "소병훈 의원, 신생아 임시번호 아동 10명 중 3명 경찰 수사의뢰",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2S3ByR3VRaFZvRlp6bWg5Nzd1NUxvOXFkQVg1ODk2dXhuUGFjcldjdTlnbFNJanl0R0I1dTFLRlJEM3cybGtrMEt3VVU2NmtCTGpIdmgtTEs2T0h0RnpWN3plSU9rdw?oc=5",
-   "date": "2026-10-05",
-   "source": "검경일보",
-   "score": 2,
-   "track": "",
-   "agencies": [],
-   "members": [
-    "소병훈"
-   ],
-   "first_seen": "2026-10-06",
-   "health": true
-  },
-  {
    "title": "하루 앞으로 다가온 국정감사",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPcEJWVVhhS2l0MmhWb3lhT2w3VDZCV2t2N0JIOHZCQWI1amZONGctV0RRVjRLX1AwbUh2bHNRXzRQV00xVGZtdUpsYw?oc=5",
    "date": "2026-10-05",
@@ -23830,32 +23680,6 @@
    "agencies": [],
    "members": [],
    "first_seen": "2026-10-14",
-   "health": false
-  },
-  {
-   "title": "박지원 \"조희대, 국감 나와야\"… 불출석 결정 강력 비판 |",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ja1ZMMjRpVHlPbnN6TG5rNEZ1V2RNeS1SaEo3SVE4SHgwSW4tNEpXdzFkQjBmV0wxWjZTVkxTOVZ1QkZtVnVxcWthZ0RvUTMzcGV0YVNYVEZDYVZFN0haYm00bldLODhTT2JtUk1aVQ?oc=5",
-   "date": "2026-10-04",
-   "source": "대전일보",
-   "score": 3,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [
-    "박지원"
-   ],
-   "first_seen": "2026-10-06",
-   "health": true
-  },
-  {
-   "title": "더불어민주당 “조희대는 대한민국의 제왕…국감 출석 생각 없으면 즉각 사퇴하라” 압박 [현장영상] / 채널A",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UdFRiZC1Sb2Y3M25CRlYxTWtEZHJFcVF6dlpER2locTJyOC1pczhGay02NGI1ZThaengyY29aM2xmaks5VFU3NUpJUTJkbV9hTi1IVzlBYk1qVE5zUGI2Y1V2MFhSQ0M0YXk4a0ZIRU8?oc=5",
-   "date": "2026-10-04",
-   "source": "채널A 뉴스",
-   "score": 2,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-10-06",
    "health": false
   },
   {
