@@ -1,10 +1,112 @@
 {
- "updated": "2026-12-20",
- "updated_at": "2026-12-20 08:33",
+ "updated": "2026-12-21",
+ "updated_at": "2026-12-21 00:16",
  "window": "14d",
  "note": "구글 뉴스 검색 기반 최근 기사. 언론 보도 기준이며 의원실 보도자료 원문이 아님. track='국정감사'·'대정부질문'은 위원 이름·기관명에 '국정감사'를 붙여 검색해 제목에 국감이 들어간 기사. track='소관사업'은 제목에 국감이 없어도 국감 재료가 되는 소관 사업·통계 기사를 주제별로 따로 모은 것으로, 같은 보도자료 받아쓰기가 쌓이지 않게 주제당 5건·21일까지만 남긴다. health=false는 제목에 국감은 있으나 보건복지와 닿는 낱말·기관·위원이 없는 기사(다른 상임위·국감 일반)로, 버리지 않고 뒤로 미룬다. 기관·위원·주제 분류는 모두 제목 키워드 자동.",
- "count": 803,
+ "count": 764,
  "items": [
+  {
+   "title": "박용갑·박정현 의원, 민주당 국정감사 우수의원 3년 연속 선정",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkc1dNWHRTUXJkNkdBSFRSTkZIS1JFN3pZcENrbUF5TTFrQjZDZmRMMVB5d0tnS2E1bW9qcnh1aHh3Nk5Ea09fakZ2Z3VnUGxzSWo5YjF4UmxNRUxCdU9aOUhoSktSTGVHZWpGa2xNTdIBc0FVX3lxTFBOdUlPQy1Lekl6OWhkYmZmNVkya0ZkTlZ5RzVFQmFqNWJCUXJWNFYxS296MzctNlI3MTNCaFdkekJWVGhUMjNKdGxxVmNWXzBDNWFPei1YSnJyRGtqTEJROGNLR01rQUhCT2YyMVNSNE5YTDA?oc=5",
+   "date": "2026-12-20",
+   "source": "대전일보",
+   "score": 3,
+   "track": "국정감사",
+   "agencies": [],
+   "members": [
+    "박용갑"
+   ],
+   "first_seen": "2026-12-19",
+   "health": true
+  },
+  {
+   "title": "이개호 의원 , 3 년 연속 더불어민주당 ‘ 국정감사 우수의원 ’ 선정",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HNmx0R0ctV2U1SkxEQkxjZDRYSjJta2RMSXhnSVVhNFVoSENZWk9xd2Q0TnBUS3UyOWdyVkJXam5YQVpUWFJNOGlORUFldWNJdXdjZXJRQ1VZTFAzeXlyWFhmR215UWd3RXJr?oc=5",
+   "date": "2026-12-20",
+   "source": "내외통신",
+   "score": 2,
+   "track": "국정감사",
+   "agencies": [],
+   "members": [],
+   "first_seen": "2026-12-21",
+   "health": false
+  },
+  {
+   "title": "이개호 의원 “3년 연속 ‘국감 우수’…농어민 곁 지킨다”",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fYllNTy0xUWR2MUhjLXZTYmFmdmNBZTVCQTFOSWtUYXdJTk5zdU5VWjg3X1MxRFNWaGdKODZIQ01qaHZ5LXFRUC1tMWhjS1NqbU1ReVRWNVdJRnp2Vi1RRkFrb2FlY0k?oc=5",
+   "date": "2026-12-20",
+   "source": "전남타임스",
+   "score": 2,
+   "track": "국정감사",
+   "agencies": [],
+   "members": [],
+   "first_seen": "2026-12-21",
+   "health": false
+  },
+  {
+   "title": "이개호 의원, 3년 연속 민주당 국정감사 우수의원 선정…농정·해양수산 정책 대안 제시",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PdVhFTEpQbDFseWVFVUdvX2J4bndnczlxYnFsX01RMVV5WVJram12N1VKeHhqS0xDMElKU2hBTjRWNmh1bGNRV01iQWREX0s2WGVHRFZ1LV9pTFphMlM4R3YwQ18?oc=5",
+   "date": "2026-12-20",
+   "source": "https://www.ppss.kr/",
+   "score": 2,
+   "track": "국정감사",
+   "agencies": [],
+   "members": [],
+   "first_seen": "2026-12-21",
+   "health": false
+  },
+  {
+   "title": "‘민생 정책’ 파고든 경기도 의원들, 국감 우수의원 줄줄이 선정",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rMl8yZlF4ZnFWZEl1RkhOSVFaTjRsR3JJS0FIVmZLQUh6VVAyWi1QYS0tcXhHUjcwSmw5eUVIRVEwYndyX3JuWEFwVW5PYjlvblI5akNGbDg5Y28?oc=5",
+   "date": "2026-12-20",
+   "source": "경기일보",
+   "score": 2,
+   "track": "국정감사",
+   "agencies": [],
+   "members": [],
+   "first_seen": "2026-12-21",
+   "health": false
+  },
+  {
+   "title": "권칠승, 3년 연속 우수 국감의원…HPV 백신·건보료 환급 등 정책 제안",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uMVVTVGpXcFdjNUV5cXJGclpSaFlSdFZWWWoyRWxMZm84cHRiMmtBWG0zZGN4aE9fbmZ3QzZpQ0t0Z2NtZlhmbTZNeVk5WmJLOHVHWlJqdHlnVVhCZUNMQkFSQ2NuQTVIVDNUNdIBckFVX3lxTFBpcU9FSGhjX1NpQURrcE9vbkRsTEc2ZVFNdFlTblJBQnZSbFlta1RiVkFaSmZPdXhmSzAtWUtpOC1qeVBkakxhaWpwb3AzemlOS2RoQTZLS3VKVkQzUUdBZXV4OTg3ODBETzlDb3Z6VnhCUQ?oc=5",
+   "date": "2026-12-20",
+   "source": "머니투데이",
+   "score": 3,
+   "track": "국정감사",
+   "agencies": [],
+   "members": [
+    "권칠승"
+   ],
+   "first_seen": "2026-12-21",
+   "health": true
+  },
+  {
+   "title": "박용갑, 민주당 국감 우수의원 3년 연속 선정…22대 국회서 9관왕",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OcUhickhPNjNhb3BKeFZpYVo3UlVNOWNYQ0ZSbXFybmVMUFpFUmJ0djFDMkVMeXVkOFZCenhJM3ZpSEZYbHczLWtFMUhJN0E0WmRsNU5lUkdYSHZBdmF4dTR4MmRxSFY4V0E?oc=5",
+   "date": "2026-12-20",
+   "source": "충청매일",
+   "score": 3,
+   "track": "국정감사",
+   "agencies": [],
+   "members": [
+    "박용갑"
+   ],
+   "first_seen": "2026-12-21",
+   "health": true
+  },
+  {
+   "title": "충청권 국정감사 우수의원은?…6~3년 연속·3관왕 등 눈길",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CRnpoYzl1dUlBcjc1b1Zsb3phRDYzc3pvazJOckZTeEc5dG9NeGI1NmROTndhMDVYVUpqVVdDcTVjaG4zSFJteGxvX054cXYyTE5qRnFRTUd1eTc0cy1NUTN4dzF4QUlLUmxFamNlVlkzQQ?oc=5",
+   "date": "2026-12-20",
+   "source": "굿모닝충청",
+   "score": 2,
+   "track": "국정감사",
+   "agencies": [],
+   "members": [],
+   "first_seen": "2026-12-21",
+   "health": false
+  },
   {
    "title": "요양원 안 가도 집에서 다시 걷는다! 단돈 1만 500원으로 전문 치료사가 직접 찾아오는 '재택자립훈련' 전격 개시",
    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9LNTBTQ1pGc2ZJU1hxV2djWGt3Y3NDWDNOWEUyWGJTMjhvZXZsejJZTmhCSDNTSWgzOVBJdm1GRXpib1U?oc=5",
@@ -83,20 +185,6 @@
    "agencies": [],
    "members": [],
    "first_seen": "2026-12-20",
-   "health": true
-  },
-  {
-   "title": "박지원 의원 , 국회 등원 첫해 민주당 ‘ 국정감사 우수의원 ’ 선정 !",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UMnB6VGhpLTBVaHF2SlpjTktrS3k1M0YxMGFUa2JLSHpUYnVlbGVJOG1IX2tRY3FNYklqWmUwOWRvcThtR3dpQ1ZiZXRpTlk5YWlSNm5NZldDODRWdWdJdFJuOXRMaGNfS2xON2xuSG1PNDNG0gF3QVVfeXFMT1RqM1NIUUZXRVp1UFpmWHJJYTA3akd5SjdSdVEyc2NUNUhPeU5uRlhKSGg4MHJwUlB3RlYzak9KSUVjQzBnSXJTWk5BTElERGF3dHo5RGQ1YnAtWFVWZkFDUlYtaTZfVVNhTmdfVTc3ZTFBbFRRanM?oc=5",
-   "date": "2026-12-18",
-   "source": "한국시민기자협회 뉴스포털1",
-   "score": 3,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [
-    "박지원"
-   ],
-   "first_seen": "2026-12-18",
    "health": true
   },
   {
@@ -241,28 +329,14 @@
   },
   {
    "title": "권칠승, 더불어민주당 국정감사 우수의원 3년 연속 선정",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE03bENNMktKNUh3cFNTbTZlSGZrNDUtbDROb09aN0JDU0JvaVV1R3kyd21NME9jYU5lSUc0Q1ktenVjY0NNMWZzc0h3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE41ZC1JM1RLcThiM2V1ckdOQl9BbXpmcUZhVHVVTTJlajBVbkMzeEJybXpHdVN3WGpWNk5mMnJJUGlZQkF6a3c?oc=5",
    "date": "2026-12-18",
-   "source": "더뉴스코리아",
+   "source": "뉴스줌",
    "score": 3,
    "track": "국정감사",
    "agencies": [],
    "members": [
     "권칠승"
-   ],
-   "first_seen": "2026-12-19",
-   "health": true
-  },
-  {
-   "title": "박용갑·박정현 의원, 민주당 국정감사 우수의원 3년 연속 선정",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYdTVvekZkUkdVVGhpcTZBbm1QTnV0Mk1ibkh3LTVGNURrdVctUXpqUTJlX29pQl9tazRma1NPUVFPaU5iR1dxZXdYXzhJVGs1ZlVXaw?oc=5",
-   "date": "2026-12-18",
-   "source": "타임뉴스",
-   "score": 3,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [
-    "박용갑"
    ],
    "first_seen": "2026-12-19",
    "health": true
@@ -484,6 +558,20 @@
    ],
    "members": [],
    "first_seen": "2026-12-20",
+   "health": true
+  },
+  {
+   "title": "박지원 의원 , 국회 등원 첫해 민주당 ‘ 국정감사 우수의원 ’ 선정 !",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9QQ2R6LVIzZzJMcWIyYlkwTlNVMHU3amxDOXNCMEhhVVgzYzZQM2hpMEFpc1pCRWdVWmR2QXhPdXRsOHppenlFNU93?oc=5",
+   "date": "2026-12-17",
+   "source": "https://www.sisakoreanews.kr/",
+   "score": 3,
+   "track": "국정감사",
+   "agencies": [],
+   "members": [
+    "박지원"
+   ],
+   "first_seen": "2026-12-18",
    "health": true
   },
   {
@@ -710,6 +798,22 @@
    "agencies": [],
    "members": [],
    "first_seen": "2026-12-20",
+   "health": true
+  },
+  {
+   "title": "백종헌 의원, 마약류관리법 개정 추진… '식약처, 오남용 우려 환자 의사 통보'",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0Q2hLVHdoRk5hdUg0RFRQT2p5eHFNVWJROFl2T3hXWG5VTmhiTURsMW5kNml5VlcwNllkZHFRNTNrMnFKY20wWVA2Y0R0eVNhYVlYNGUxUWZIbFpsZHpCWTE3dDdtVHVL?oc=5",
+   "date": "2026-12-17",
+   "source": "가야일보",
+   "score": 2,
+   "track": "",
+   "agencies": [
+    "식품의약품안전처"
+   ],
+   "members": [
+    "백종헌"
+   ],
+   "first_seen": "2026-12-21",
    "health": true
   },
   {
@@ -1292,6 +1396,20 @@
     "조배숙"
    ],
    "first_seen": "2026-12-20",
+   "health": true
+  },
+  {
+   "title": "안호영 윤준병 박희승 박지원 국정감사 우수의원 선정",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEUHVpTnlYUnJLU3lZZG9VbUxJdVZzaXh2cUtSNmQ0YXVGTVE4dlF0NXJ5cDdBd1A3UVlIZ3pSZjhnQXBnVHlKeEtHUVZRRUpmT2cxTTByMWs2bXkxTHBIaDdRYWpWcUh4UHVqN9IBcEFVX3lxTFAxOTh5UVpuNWkzUTExWkpDQXlqXzBEeWNneUdjZUNXbTNzVHhnLXVUamhOOGFfOEhheDRrNTQzM0Q3ZmFsaWtEYk9oaGVia3pfdzBlT2wwbTV3QlRZdjZYX3IxZk95RG9oZXUzZFNFM04?oc=5",
+   "date": "2026-12-16",
+   "source": "전라일보",
+   "score": 3,
+   "track": "국정감사",
+   "agencies": [],
+   "members": [
+    "박지원"
+   ],
+   "first_seen": "2026-12-21",
    "health": true
   },
   {
@@ -7301,18 +7419,6 @@
    "health": true
   },
   {
-   "title": "[2026 국감] 한의학 과학화 실패…\"한의약 AI·디지털 예산 50% 삭감, 사실상 퇴보 수순\"",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBnWFNna2pKbEJBa2ZaMUJYcWhfZE5lTDYxYVhXaGx0dmV0aDg3VzkyblBNXzV3cjBORWJDN1l6UEdSWVBYaE9RYm1IemlYdkhXZ2c?oc=5",
-   "date": "2026-10-23",
-   "source": "MEDI:GATE NEWS",
-   "score": 2,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
    "title": "[국감] 의원 질의에 답하는 홍지선 장관",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzcjNLaFVxZVJqSUZuay1HSGFienRYcnkwZ0JiT0ZGTnRmOENRcmNidDBQUzZfM01yd0hheFlJRmN2d0NZM0ZTNGxWaw?oc=5",
    "date": "2026-10-23",
@@ -8015,280 +8121,6 @@
    "health": true
   },
   {
-   "title": "[2026 국감] 이소희 의원, 이번엔 의료분쟁조정법 하위법령 태클…\"왜 의학회와 수의계약?\"",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hWUstQmlHcGdsYjVob200bUZpb0JGSWJBaTdHS2tXU2pvWlVvWV84SE9iaDI5ZWtzNTM3Uk5wVHdEdTY3V1VoZlNrOXZDWjcyeW5nVQ?oc=5",
-   "date": "2026-10-21",
-   "source": "MEDI:GATE NEWS",
-   "score": 3,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [
-    "이소희"
-   ],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "이달희 의원 “의사과학자 양성 예산 16.7% 삭감…정부 국정과제 역행” 지적",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JeG90Qk81SkhHdzJENEFPWlZPNFpVOXNKVi0yd0pWcU81SXgtU0lrNmFDbTJURm5DbzlPaWVSWm9FZHhRaG5senNtVUxsZUgtQ016eHhUcEJVdHRuOUMyNGo2NS00ajFwNzNF?oc=5",
-   "date": "2026-10-21",
-   "source": "웹플러스뉴스",
-   "score": 2,
-   "track": "",
-   "agencies": [],
-   "members": [
-    "이달희"
-   ],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "\"17개 보건의료 분야 기관 국정감사 실시, 이만희 보건복지위 위원장\"",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSMjZEMXhfMkpvM0ItRWQ1ZFlwdFp5MU1lMGRYdS1zT3BNYmNxSlpVUmN0OUtxZGd3UndENkZ3RUtMTllMbktHenFVZXpKUUlzbXBoQllNek01QjNP?oc=5",
-   "date": "2026-10-21",
-   "source": "선데이뉴스신문",
-   "score": 3,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [
-    "이만희"
-   ],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "[국정감사] 이달희 의원, “의사과학자 103명이 배출됐는데, (정부는) 연구 활동을 추적하는 자료조차 관리하지 않고 있다\" 지적",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44cmJ6TDNXWjNjM1ZxTDRVbkludW1OMjIwWUxuclc1Q1QxUU5BNVpMREdYRDBWYWRqbng4MC1LaG9CYjNxcWtZN2FtQnF1Yy1QMXd2WGNwMFlZZTVUUG9IbUpTLWh6clJsSWYxdEdB?oc=5",
-   "date": "2026-10-21",
-   "source": "에브리뉴스 EveryNews",
-   "score": 3,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [
-    "이달희"
-   ],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "[2026 국정감사] 9400만원 들인 북한 보건의료 백서…남한 제조업 비중을 0.1%로 적었다",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9meUtSSEtFY1p1M01CNFpST2RyWGVyZDZRQ3l3WFVUWDZrVWY1SUxpWUFvU3VCU0JraUR3T3hONmduQjR1T3owY0FkMEFlNHBxNDdQb3RLV0lKYkViNzFWWkVmNkxBblhEZGlnS01R?oc=5",
-   "date": "2026-10-21",
-   "source": "https://www.seoulilbo.co.kr/",
-   "score": 2,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "[2026 국감] 남인순 \"혁신형 제약기업 인증 취소 기준 불합리…제도 개선 시급\"",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HeWVxR2RCZ240Mmh1REUwS01DRWJuNXYxakpkUW4zMGl5N21idzVRenRPZVBxWlhVVVVRaERnb1RyTVA5Y2oyS2E1M0N0QTZfbkJEWkUwLXNmZXVXdklvQk5yck1DNmExWGU5Q0RLZFVERkYt?oc=5",
-   "date": "2026-10-21",
-   "source": "세계뉴스통신",
-   "score": 3,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [
-    "남인순"
-   ],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "[2026 국정감사] 리모델링 끝난 올해도 입원 지연 2962건…국립암센터 간호사 합격자 3명 중 2명 안 왔다",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIb1pIU2RQLUxZTEx2S1lvS0EzeDktLUNyVGxxRldxdm0yUkF2V0ZnZEx5b2pKNFRnUWE2cTUtMHZ2NFh2UHp1Z19ORi0zck5sVW5qTU00TkpvTjNBZFIzdlZnaWVlMzFHUlEwVzJn?oc=5",
-   "date": "2026-10-21",
-   "source": "https://www.seoulilbo.co.kr/",
-   "score": 2,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "박지원 “기아 김도영, 니 땀시 살어야~” 국감장서 말한 까닭",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMUThzRUhpT3VjQXRXZUw3R0lFR3B5akNQaXJaMnQyYUJTaXJ0VzU1enRxenRMQlFHLWNYa21aVFFLalNlT0Nyd2pDWGdsOW9wcUdnUFlLN3Y3eVVubXBGOWg2OEF6N1lFTXBvZ1cyajBZRGFN?oc=5",
-   "date": "2026-10-21",
-   "source": "한겨레",
-   "score": 3,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [
-    "박지원"
-   ],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "'도영아 니땀시 살어야'…정치 9단 박지원의 국감 '위트'",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94U2MwTXJZVXM0WXJreTlsNnVvb19GM3l3aVk2ckxDcFQ1OXd3MHgxdHZkQ0pTakZBeUNoX1hJR0hJWU55VUVzZ2dvdENTVEhjWUE?oc=5",
-   "date": "2026-10-21",
-   "source": "노컷뉴스",
-   "score": 3,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [
-    "박지원"
-   ],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "이달희 의원, 한국한의약진흥원 국정감사에서 전통 처방의 현대화 필요성 강조",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41SjR5dHpWb2ROcTdPTVBWUTB3SHNMSWJYcDMtZThFOXBBN1B1X003R0RuQ3U1NTVTdmhuTnZHanFfX0hLeXl6SHJsMlZCVjFiZkxfb2V0dU0zNnlsbTZGVGt2bzRDdXdEYkVRNXFhOA?oc=5",
-   "date": "2026-10-21",
-   "source": "여성종합뉴스",
-   "score": 3,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [
-    "이달희"
-   ],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "[2026 국정감사-복지위]이달희 \"의사과학자 양성사업 예산 16.7% 삭감…복원해야\"",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oWmh4SGttbzQ4eW9ySDJnZk04NHFJZ1pLV04wRGdNRVhRaW50Ti1ERlNQWl9xNGU5Y2pLdlZqNlZzRy1ienIzWUd5d21uRXRGSm16b0NtWDliOFpXbWhUWllFQXBJZHMzNkl2Z2tB?oc=5",
-   "date": "2026-10-21",
-   "source": "폴리뉴스 Polinews",
-   "score": 3,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [
-    "이달희"
-   ],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "[2026 국정감사-복지위]이만희 \"결핵검진보다 마약검사 집중\"…대한결핵협회 사업 편중 지적",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4ySDVNaWUyMnhOTEpRaFBGRmJCYTR6VnBsVUk0V2xJTUFZUm9qOFpPV01vSDlxNEVZT1FyVlFQOWdXaXg3SHB5Ml9hN3c4QmNmUDM3ZHRHd0dfRE1jdUVHUndidnp5Y2dNSDBJZ09n?oc=5",
-   "date": "2026-10-21",
-   "source": "폴리뉴스 Polinews",
-   "score": 3,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [
-    "이만희"
-   ],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "이만희 의원, 결핵검진 보다 마약검사 실적이 2.5배 더 많은 대한결핵협회 지적",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TNFh6UzlQcmtBWndUMnZVNzBVS0xsMlZnLUpmem54T0xzOEp6cktlREZrVC1GTWhyV3BhZXJMVVN1dlRUenFYWDhlcF9Rc0xXSGRpSENiamw1U1hTVlRvUll2OUlnRzA?oc=5",
-   "date": "2026-10-21",
-   "source": "일간대한뉴스",
-   "score": 2,
-   "track": "",
-   "agencies": [],
-   "members": [
-    "이만희"
-   ],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "[국감] 이만희 “결핵검진보다 마약검사에 치중”…대한결핵협회 사업 운영 질타",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rOTJmSGlxVS1BVlNVakM2cVl1bDJGQ1ZBRmVEVXlzYTl1U2tyU1VQdXRucHNRNUx3bmpITEVIdWYxbXc4WTc1MVpaTFVwV2x4UmVudmJoMmF1dDVWT1F5ZEJjaDhXaGFsU2xJbjBB?oc=5",
-   "date": "2026-10-21",
-   "source": "위클리오늘",
-   "score": 3,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [
-    "이만희"
-   ],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "결핵검진 4,839명, 마약검사 1만2,475명…이만희 의원, 대한결핵협회 사업 운영 “본말이 전도” 지적",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zZGlfbkYzY1F6R0E3Q2VDdVVCRmJ5eGVsVVJReElfekFLSklWVV9LUldrck5iTnVNN1lPY2RuSUt5emp3YjV3M3U2dG1MeXl4d1FCc1hWN0gxZTVDNm9NR2NlTTNWTVgz?oc=5",
-   "date": "2026-10-21",
-   "source": "창업일보",
-   "score": 2,
-   "track": "",
-   "agencies": [],
-   "members": [
-    "이만희"
-   ],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "[2026 국감] 이소희 \"국립암센터 입원환자 줄었는데 낙상사고는 35% 증가\"",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8wTnFVRTNfOWl2SV9mQ1FiNXMzWGFVSXcwaG8xeEtFellxNDdZZG9DQkRzS0ZmU3VjeU5CNmZmLVpQNzNqemVWWlNkSmRrejhWOWExN2JLMWo5ZVVC?oc=5",
-   "date": "2026-10-21",
-   "source": "뉴스핌",
-   "score": 3,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [
-    "이소희"
-   ],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "[2026 국정감사] 판결 늦은 의료사고 피해자, 내년 5월부터 대불 못 받는다…복지부 놓쳤다 인정",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83TlFWcmRWYXg3cUZtTXNxZlBEN3J0dVFNR2d5NHFTdmMyZF83VlJQVUdrR00wRGZqcWJTN2ZQUHBSRVVTUmVlTFI3eHB6WU9ucWJ0bVY2MEhOVGc0QWlSU2habDhFZkMtWkx2Nlp3?oc=5",
-   "date": "2026-10-21",
-   "source": "https://www.seoulilbo.co.kr/",
-   "score": 3,
-   "track": "국정감사",
-   "agencies": [
-    "보건복지부"
-   ],
-   "members": [],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "이소희 “국립암센터 환자 줄었는데 낙상 35% 증가…인증 사후관리 강화해야”",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TOXdReXFYMlliVlFZOFdpNGlMNE56VTlwSzlQQ1RkMG96OHR5YmFPV1h0dDhHaDdyVlpQU0Nlam9jSjY2Z0JuREU5UENhRjZVQXRqa2ZZaHg0N3NsbU5oUUw3emVxVnZUSWtN?oc=5",
-   "date": "2026-10-21",
-   "source": "www.kmsnews.co.kr",
-   "score": 2,
-   "track": "",
-   "agencies": [],
-   "members": [
-    "이소희"
-   ],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "이소희 \"2명 사망 치과, 국감 후 대책 제출 안 해…환자 안전 부서 필요\"",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Nb2xlSHZMYjlNUDFOQzNCWU1BRXZlTDdpalNSeVhfMTdNWlpzY1JwakRENkE2QzZrZXdTN1RFeUJaOXhPRy1COXFvZERuNi01bkE?oc=5",
-   "date": "2026-10-21",
-   "source": "노컷뉴스",
-   "score": 3,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [
-    "이소희"
-   ],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "2026 국정감사",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tdjZEeFhITXRrbHhQVVdCQUJueElKVkFFbTI1WTFVN191cE1SN2pqTmExZENoUWVxbE5mQVFPOWpwcmFOeTBPVGVSajAwcXZXbDBkQk9ZN0gtdVp6djBoY3RqTmViYzhHdEVPc1pYSDdVZ1JPUXfSAXhBVV95cUxPYWpDNDd6TWU0emRBZGw1NFlrWFVEX2hnM1ZPUmw5WUtTeFFZNnhPTDFBbEFEeEE4TEJOeC01b2VEdkhNb29aWUE0OUxsaVROd2NHcTN1bGpMYWZ1UGVMU3RJeW04UVFzUmdUMkRtV2hETEx3Q04zVEk?oc=5",
-   "date": "2026-10-21",
-   "source": "인천신문",
-   "score": 2,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-10-21",
-   "health": false
-  },
-  {
    "title": "보건복지위, 17개 보건의료 기관 국정감사 실시",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBIQzMwcXN0VmxZaTliblJUaURYX1BaRWxTUng0cXpJN0RYUjM2WHRDdUhBX1A1TFFsSm1fcHh0YUR0YUk5NTlSQlRQczRPRlhCQmZmbzltNjFvMjE3czdORHc0MUFSVmpsV1I4NFFodktGNFVZ?oc=5",
    "date": "2026-10-21",
@@ -8562,153 +8394,6 @@
    "agencies": [],
    "members": [],
    "first_seen": "2026-11-04",
-   "health": true
-  },
-  {
-   "title": "“매일 휴진이라더니 한약은 택배로?”···국감서 드러난 '깡통 한의원' 의혹",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FX2M4dng4cWZlRU9hQTcxZmdycjM1NW55ck1hWkF2anJjZnZFSkFqVWZwZ3A4V2FRTEV4VUtOb2t6aS1ZQUt5U2owc0VMYS01U3U3cG91Y1VlcWZ1X2lKcGpReEhOc1BJWlNRWUw1R2Z4V2vSAXdBVV95cUxNTG1WdGR3aVNJUGhYMG5DNWZrSl9hNmg1cnRkUW9QMnQ3Nk1yczBxaDFVcTlfWVBqQU1JVFBiOGhFWDc0SWc2S3lIMVFIb1pmeXN6QlJPQ0JkZ0tHR2xDd0RyQTlYN2RuQ1pDXzlKWlhQYTdtSHMxQQ?oc=5",
-   "date": "2026-10-20",
-   "source": "여성경제신문",
-   "score": 2,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "[2026 국감] 인요한 적십자사 회장 인준 지연에…김기웅 의원 \"대통령 인준제 폐지 추진\"",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VSnBYT3hEeFQ3Wk5YWFFObDlRVXp5VjRTMXVhMjFwaW42VUJoWFlpdDVGR0ZXRzNUUUtfb2FkeGpqM2ljUWhMWFBuQ2FMVTZsMEE?oc=5",
-   "date": "2026-10-20",
-   "source": "MEDI:GATE NEWS",
-   "score": 3,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [
-    "김기웅",
-    "인요한"
-   ],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "박용갑 \"인구 10만 명 당 결핵 발생율 35명\"…고령층 위험",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJdTZCVmF6UTRJdVZFVE5KbGNaNnBCNEZXdXFhbzZnZUZETktSelJOWmtuRGYzZ281WUNnSHk4R0kwbnRBSXk5Y1hUOC1IakxkcWNvRDlsWXpqS2hPaTFndXYtU2RnQUI3a3BzcHhVaw?oc=5",
-   "date": "2026-10-20",
-   "source": "대전일보",
-   "score": 2,
-   "track": "",
-   "agencies": [],
-   "members": [
-    "박용갑"
-   ],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "[국감] 박지원 의원, 법사위 국감서 질의",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5YRkxLY1Q0a0JwZFdPSEVfek1zdF9Od0laRnRQcGxvS1pTeHVNTWxkT2VCcnBqaUFqY0VXcHUxOE41ak9rREE2LWdfOA?oc=5",
-   "date": "2026-10-20",
-   "source": "뉴스1",
-   "score": 3,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [
-    "박지원"
-   ],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "국감 질의 답하는 곽순헌 보건복지부 보건의료정책관",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BZ2tqc0dfaGxTVDdHZ1Z2V0pCQzlPRkpTSlRoM3ZaZUhpRTNSaEF5UDNXeTJySTU4ZTc0cGFlQVNKd1BZUUVwX28zTWphdEdwVDdRR2hIemc1ZjdC?oc=5",
-   "date": "2026-10-20",
-   "source": "뉴스핌",
-   "score": 3,
-   "track": "국정감사",
-   "agencies": [
-    "보건복지부"
-   ],
-   "members": [],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "이창훈 한국의료분쟁조정중재원장, 2026 국감 질의 답변",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Jb3lNRWg3NmJiVDNWV3BNSGgxZlBFbXJZU2xTd2w5bThCZkl6MkJxUDg3el9UT2xTVUZaZmtidHNHS0M2WUdtUFVHcTZtN0ZaSzBpaE1sNXJuTmdT?oc=5",
-   "date": "2026-10-20",
-   "source": "뉴스핌",
-   "score": 2,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "[2026 국정감사] 서미화 의원 지적에... 복지부, 장애인 위기가구 1만 3476명 조사",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OTDgzNmQ1QkFKV3ZIZzVldWVqeHFkT2RvZG5HOFp2NWplTFJJOEJ1M0o0Rzk3QS1PSHk3UG9KeXMzVnk2WFp0VjhDdTBpMXJKNjgyUVRtTlRpWGU5VXNRUzZzMWZ4VTJPRTByTA?oc=5",
-   "date": "2026-10-20",
-   "source": "베이비뉴스",
-   "score": 4,
-   "track": "국정감사",
-   "agencies": [
-    "보건복지부"
-   ],
-   "members": [
-    "서미화"
-   ],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "환자 배상 안전망부터 없애나…보건의료 국감서 제도 허점 질타",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxQmhKc1dYVE1ObXhxbEJUQjhKZ005Tl9Cc0JFa1NpWGU3VlVCMm9xM2JhVWpleTY5OS1zTnlOanpLZHVBdU5KcUtMU1U3SDVXRlo0eG8tYk9tTndHcTdWcWVscW9xa3hoTWFPN1pB?oc=5",
-   "date": "2026-10-20",
-   "source": "아시아투데이",
-   "score": 2,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "복지부 산하 보건기관 국감...선서하는 고상백 한국보건산업진흥원장 [TF사진관]",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56dF83VS14QXpUQW5rVV9ZV0U1RG1OOVBwZEtzZHE4RW54eHgzd3ZjREhUQ19jRFZqakw3SUpyZXNMVTdSZzNSWjQ5VlhJbTBEYVVfV3AtR2NnU0VCbUHSAVhBVV95cUxPUXN3eV9KZm1pMks0clM1R0FWZWhUVG9KMXlfWWViR0taNjlFbUFVT2hhMGZBQzNCeHJmVmk2b2tYNUp2U3h6WGtyRnVOZ0tuS2hCYk9DRlNy?oc=5",
-   "date": "2026-10-20",
-   "source": "더팩트",
-   "score": 3,
-   "track": "국정감사",
-   "agencies": [
-    "보건복지부"
-   ],
-   "members": [],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "[국감] RSV 입원환자, 65세 이상이 영유아 첫 추월",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5JdURxYkdtS1BGTTNBcVpacUROeVBsYXI1d21naWdRZVdkcnlLUWR6VnhmM0M2QzZUSGh6WVF1NFFoUEZS?oc=5",
-   "date": "2026-10-20",
-   "source": "후생신보",
-   "score": 2,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "[2026 국감] 북한 도발에도 의료지원?…국힘 \"국민 눈높이 맞나\" 질타",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NaHFmNUJEckVOUWlPMUU4a3UxLWV4MWd2YzUwMUtyNUxoa2JQOXJvdTdGN01adHFqTm5Vb2M5ek9CQWtxVXhxS0lLQ2h0aDNOYzd0VzloQ1ViaVZ2?oc=5",
-   "date": "2026-10-20",
-   "source": "뉴스핌",
-   "score": 2,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-10-21",
    "health": true
   },
   {
@@ -9150,36 +8835,6 @@
    "health": true
   },
   {
-   "title": "백선희 의원 ‘원료 자급화 무력화하는 심평원의 과도한 규제, 제도 개편 필요",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DeTlQeFlRX2tac2l6OTlERVhVSVgxOF9xQW5BQW80ZUNaYmRLVnYtWjczUzlSbzRFVC04ODRoRmwyTEhqb01GWTZlN2Q5NWJCVlVEWU5yTTNEMGxmeHpiOUN5ZEJkQ0tkYzJZSy1R0gFwQVVfeXFMTV9SQWZQZmJ6NVRGb0JZd2MyM0hVeERXS0VqYm1HaUV0NElvWmNZSVpWZ3V0WkdTeWxqTGEweUZWOXoyUk8wRUV5VnVISnc2VWJaclB1b3RBa3d2SjJGYzZmR2liLVlpTEJ5a3VqRFgtYw?oc=5",
-   "date": "2026-10-19",
-   "source": "내외뉴스통신",
-   "score": 2,
-   "track": "",
-   "agencies": [
-    "건강보험심사평가원"
-   ],
-   "members": [
-    "백선희"
-   ],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "[국감 브리핑] 진료 없이 등록된 '평생 2개' 임플란트... 이소희 의원 \"등록 절차 고쳐야\"",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJdHVRWDBVbE5jMkhJQjRCY3JXX2RMU3Z6Q0FqWkNBTlN6YmlOMVJGNnI0aXJ3MUMwSXdWbkdwWWJzV3dvVFpsZzd3WGlETjZQZ0RjVkNGMmdma3VaRmZlSmhtMHNwejNqZGg5N1hn?oc=5",
-   "date": "2026-10-19",
-   "source": "덴탈아카이브",
-   "score": 3,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [
-    "이소희"
-   ],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
    "title": "[국정감사 보도자료 박지원 의원 전북] 지방의료원 진료수익 회복에도 의료손실 5,573 억원 …전년보다 8.2% 증가",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HUUlXZWV1NUZudFFQVE5GTWo5c3VPRGozM0FKT0ZBbVhzVVVyQzVtUm81aTZUSkZTTzFRNXhYeXRXUk02emwxUk9kZmZZT3ZNYjBBdm9jZ2NRUF9EUE5ZSW11SEV5WUdNTTQ0eXptUURLSE3SAXdBVV95cUxQbVFpaXp2dzR3RTZWaEJGUktFSXFtWlRGU2RmVlNwWmdueV9ReUxXMS02cmhMYUtrQVZ5RTBKdDJYTGp3d3JnWjcxM3JNd3R2aEtycGdtSnNoanFIRmlnWVplN3JJTWJ5WVYwNHBXNnd3S0FqM184MA?oc=5",
    "date": "2026-10-19",
@@ -9367,18 +9022,6 @@
    "members": [],
    "first_seen": "2026-10-23",
    "health": true
-  },
-  {
-   "title": "[국감] 국정감사 기다림",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPNVBSVlJleFNaeGZZYklVYm9uMzVwNUI4UzdBZUVJWVFRYVBOeWU2cXZVTjdpOGEyc2VvMlVyc1R0OFRDRVNURlVvdw?oc=5",
-   "date": "2026-10-16",
-   "source": "뉴스1",
-   "score": 2,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-10-21",
-   "health": false
   },
   {
    "title": "[2026 국정감사] 장기요양 가족휴가제 이용률 1.65%…대상 확대에도 이용 저조",
@@ -9676,54 +9319,6 @@
     "이달희"
    ],
    "first_seen": "2026-10-28",
-   "health": true
-  },
-  {
-   "title": "[국감현장] 치매안심 재산관리서비스 '유명무실'…목표 750명 중 실제 계약은 6명",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0U1M0bVpabk9td3V0OEFxdXhybzFfNVZPZm9JNnpteDNjOE9qZW1jX2VXZ0xhNmJMMDNFMlh6LVdjZTdJbFJjRHF4MW9RdkxBQ2JIZXpyM3IyYlloLS1FN2FsbVd5blpGT0FqQg?oc=5",
-   "date": "2026-10-14",
-   "source": "메디컬투데이",
-   "score": 2,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "[오늘의 국감] 국힘, 국정조사 요구·국감장 퇴장까지…與野 신경전",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YSW1hOTZHaXg0eUZtdjlERFhfallkbDlLNGZOVDAtcTBja2ZkSmxvaTRhdDJSS0hEQWcweGQ2RldpblowWGMwNnk2RjdzY0NGRmVTTTRZNUZIaXJpRVJQTzRJcXE?oc=5",
-   "date": "2026-10-14",
-   "source": "매일일보",
-   "score": 2,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-10-21",
-   "health": false
-  },
-  {
-   "title": "국감 질타에도 정신 못 차렸나…똑똑플란트치과, 이벤트 광고 지속",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFUFZ5QkVaekNMQWIxUk1nRzRBVmc3Y05oa1E5emFqdHhuWENtS01VRVpTTFMtWURhUGRkS3lPM0FtemxVZnNVcGp5V3FHUXZITFprdldkek9VeXdCTGZuV19iY3o1NFJmWjhZ0gFvQVVfeXFMUEI1a21vYWlUbjBic1c0a1dNd1V3VDVMSXQ0aWRvS3laekttTDBycHo0Q3M2LWxSczBmSjNoV0pHa3FtYlF1d0R0R0cwRGpLWmRfb3JwVTd2Q19aNkxJczFvaVdjUlFxSWdRdGhMakFN?oc=5",
-   "date": "2026-10-14",
-   "source": "더퍼블릭",
-   "score": 2,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "[국감]국민연금 해킹 시도 하루 787건 탐지…보안인력은 정부 기준 절반 수준",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zQTVqM1F6bTJ1dUhUTXhQVUpiN2xJLTdnQVFsb1Rnb1MxdXZhbGp4eDEyeUdTQ3hLVzdyX3Ywcm9Hc2hIU1BGTHJxYzNQMEpOYkRvRkpKbDhvZHJob25JaHY3QnBleXM?oc=5",
-   "date": "2026-10-14",
-   "source": "행정수도뉴스",
-   "score": 2,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-10-21",
    "health": true
   },
   {
@@ -10061,20 +9656,6 @@
    "health": true
   },
   {
-   "title": "[2026 국감] 희귀질환자 ‘생명줄’ 특수식… “식약처가 공급망 관리해야”",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYTWhpQW5GVUExWnRaTENzNlVKc0l4cFRhcUhFS2VENmtHd3lRTWt2YUtkVFlvVkczRV84MU1YYUR2TlNUbC1LOHUzSFJ4MnBzVXF4aFFSSmcyN3gwSWZ1eV9oUkVLLUhRdmfSAW5BVV95cUxPQkdTcjZVT1RFUWRSRFVHYVZIUWdadjRjMm91cENfaFhqZU1hazFvbGJKb3NWNGRhVF9QWXhSMFBuazFtdHRXQXdXOVJ2eFFhQ1dZZ2ZwZEFjMXFXeXZ6eWVpTnZ6a294cFJCdmlNUQ?oc=5",
-   "date": "2026-10-13",
-   "source": "뉴시안",
-   "score": 3,
-   "track": "국정감사",
-   "agencies": [
-    "식품의약품안전처"
-   ],
-   "members": [],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
    "title": "국감 2주차 여야 충돌 확산…조희대·호남 메가프로젝트·제넨셀·北 규탄결의 공방",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpRE9abGJGVXdPVGhwNlBEV2VoM0lJV01MNDB4VmF3TmhFLTZ5NTM3VU5TZ3JRV1l1elprMmlnUEJWU2VKMlRtWDZuUG16SGRBdDk5eC1mTnkxM2Nrczk3clB2Wmd2SHlR?oc=5",
    "date": "2026-10-13",
@@ -10334,110 +9915,6 @@
    "agencies": [],
    "members": [],
    "first_seen": "2026-10-25",
-   "health": false
-  },
-  {
-   "title": "국감 2주 차 여야 격돌…사법개혁·검찰개혁 쟁점 부상",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83empCaXRFOXgxZ19La1BId2lGTlpyRlhuSkZzUTJvOGJIRjhQdlpuN2RobHdhYXJ6U3FpT1FUVHBRbGJaVkdGakM3RWFGbjdOTTV6My1rWDlhbnktSUZvOC13RklPS3czNVpZ?oc=5",
-   "date": "2026-10-11",
-   "source": "일간투데이",
-   "score": 2,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-10-21",
-   "health": false
-  },
-  {
-   "title": "[단독]국감에 '면담 시늉'…복지부, 크론병 환아 경장식 늑장 행정 '눈살'",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10V1BjOEVrQy11TnBHUjBKcGV4M2lHRWxPRlh3RWVrMEtSek5ZVzVxSEJfRmtrVzM3ellIaUhHTDJtWmJVb25VdEZ4TFNzbVJ6R1Utb0NUVkhGMEFLVGlFdk5LcERNTVRkVnVYTnRWb9IBc0FVX3lxTE1ySHNuQVJuVUJXZTdwYnRqa1BWMU1lN1FjVjVfX3NScFd1al95dTFoNnhCM2JiZUR4RjRsUHByZDg1azU3dzJNaEF2VXd0c3NmQlFsNzBzQmRDekVuQkx0TjYtVXFaZW5vU0hPaUowRjk1WnM?oc=5",
-   "date": "2026-10-09",
-   "source": "청년의사",
-   "score": 3,
-   "track": "국정감사",
-   "agencies": [
-    "보건복지부"
-   ],
-   "members": [],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "박지원 \"코로나19 백신 피해보상 심의 완료 비율 1.9% 불과\"",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvX2JhcW9IZWdOOEdHaEc5UEdrSHRnVFhza0dhREVWcTlWUEpkY0F3VU1YQzRmRzJyRzlJYi1ES3hLYW1WSjlPNFhpV0NHb3paQ2VXY3ZGb0dGZVHSAWBBVV95cUxQaE91WlhVdndybFg1YXp1U0tLYUdLVlpmUFJ4UnZ6SnI3SDdacEF5U29uZDdjNXAwR2huNHZrSlFyQlVaVDhEcHM2LVllNmlVTF9DQ0x6NzI2cTF0aWlJSUE?oc=5",
-   "date": "2026-10-08",
-   "source": "연합뉴스",
-   "score": 2,
-   "track": "",
-   "agencies": [],
-   "members": [
-    "박지원"
-   ],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "[2026 국감] 국립대병원 9곳 중 6곳, 필수의료 전문의 채용률 50% 미만",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1maWNqUUtjMzlfVGNqWHJYSEZGY1RjcloxZE5EM3M5c01wU2FmM01UTmN6OGwxQXJrUTIxdmhYdUZCYld2QVpwV19oVFFnWjdxdTd4ZUNzdFVkUzdi?oc=5",
-   "date": "2026-10-08",
-   "source": "뉴스핌",
-   "score": 2,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "박지원 의원, C형간염 국가검진 감염 확인 1,116명 중 치료 시작은 201명뿐",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9aUU84Nlg3WWlkTkFKRnBJWVpSaDdzXzR4NWZzN2Z0dFBudDZHcllYa2Z2alljS3VTc3VjWThOSzlFbk51OWp1dmQyQVRxdVpCdTh4bFN2XzVBYUs3MU4tTVp1ZVlKajM0VkE?oc=5",
-   "date": "2026-10-08",
-   "source": "투데이안",
-   "score": 2,
-   "track": "",
-   "agencies": [],
-   "members": [
-    "박지원"
-   ],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "[2026 국감] 복지위, 국립대병원 교육 우려…복지부 \"새 교육 시설 확충\"",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LYmJCSmhaYWxuNGxSb09UbGc4TU5jSkszTExNcDFuZ0ZvUW1VUHo0YWRtRGYwUkluVTliMDNIbVZkNGZjM3czTUhyTFoxN1l3bnlZOXpkTGk2X0h4?oc=5",
-   "date": "2026-10-08",
-   "source": "뉴스핌",
-   "score": 3,
-   "track": "국정감사",
-   "agencies": [
-    "보건복지부"
-   ],
-   "members": [],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "[국정감사] 똑똑플란트 치과 국감서 도마…잇단 환자 사망에 진료·응급대응 논란",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BcVBpWDEyajF2Z2ZRaDdWQjRkR0dZTU9OV084NGZtSF84T1lrQmxocWVXZDFRcS0yMGVpVF9UV1ZhR2Q4M2R1cFVtMTZHTnV2anoyV2R2RVIwZ2FfckxFZFFETGw3WUp6WUtR0gFvQVVfeXFMTVh4ZkVmZjNXVkxLT2ZFb2dCV3luUlRpNkhnRk5TTUdjZlMzRTNwU0FuUGFmRlFRY1dLbVBVUTAzczZmUHh2Ymo3LUlES0ZabnZUYnpBWlVlRlFCejZ4UWl1NnduY1BfeERGRzJ5cU9r?oc=5",
-   "date": "2026-10-08",
-   "source": "더퍼블릭",
-   "score": 2,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-10-21",
-   "health": true
-  },
-  {
-   "title": "국정감사 대책회의 참석하는 민주당 원내지도부",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBpWjdXWkpHak5ZSHBCc1ZZQjJxMjI1eThSVzFWcXIwSE1oYU1hUE9fOUJyRE5EblpkQ1Q0UkcyMmh4VTl5VVItRXpBNA?oc=5",
-   "date": "2026-10-08",
-   "source": "뉴스1",
-   "score": 2,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-10-21",
    "health": false
   },
   {
