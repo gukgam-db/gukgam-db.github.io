@@ -1,10 +1,23 @@
 {
  "updated": "2026-12-21",
- "updated_at": "2026-12-21 00:16",
+ "updated_at": "2026-12-21 08:33",
  "window": "14d",
  "note": "구글 뉴스 검색 기반 최근 기사. 언론 보도 기준이며 의원실 보도자료 원문이 아님. track='국정감사'·'대정부질문'은 위원 이름·기관명에 '국정감사'를 붙여 검색해 제목에 국감이 들어간 기사. track='소관사업'은 제목에 국감이 없어도 국감 재료가 되는 소관 사업·통계 기사를 주제별로 따로 모은 것으로, 같은 보도자료 받아쓰기가 쌓이지 않게 주제당 5건·21일까지만 남긴다. health=false는 제목에 국감은 있으나 보건복지와 닿는 낱말·기관·위원이 없는 기사(다른 상임위·국감 일반)로, 버리지 않고 뒤로 미룬다. 기관·위원·주제 분류는 모두 제목 키워드 자동.",
  "count": 764,
  "items": [
+  {
+   "title": "[2026년 결산]지역의사제·공공의대·국립의대 신설...의사인력 양성체계 재편",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YTG5hSGp0bFBSbVZWVkt6TDF0c3JLYjVSWG9UcWMzWnFRNVFKRGhDVWRxUlg3TGJUWHNJdjVBOHpmTVdiSmJ4LVZKajRudnBpS25VLWQwQmxxX1cxTnk0bUxxUkJ5aFRxaVE?oc=5",
+   "date": "2026-12-21",
+   "source": "의학신문",
+   "score": 0,
+   "track": "소관사업",
+   "topic": "의료인력",
+   "agencies": [],
+   "members": [],
+   "first_seen": "2026-12-21",
+   "health": true
+  },
   {
    "title": "박용갑·박정현 의원, 민주당 국정감사 우수의원 3년 연속 선정",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkc1dNWHRTUXJkNkdBSFRSTkZIS1JFN3pZcENrbUF5TTFrQjZDZmRMMVB5d0tnS2E1bW9qcnh1aHh3Nk5Ea09fakZ2Z3VnUGxzSWo5YjF4UmxNRUxCdU9aOUhoSktSTGVHZWpGa2xNTdIBc0FVX3lxTFBOdUlPQy1Lekl6OWhkYmZmNVkya0ZkTlZ5RzVFQmFqNWJCUXJWNFYxS296MzctNlI3MTNCaFdkekJWVGhUMjNKdGxxVmNWXzBDNWFPei1YSnJyRGtqTEJROGNLR01rQUhCT2YyMVNSNE5YTDA?oc=5",
@@ -33,7 +46,7 @@
   },
   {
    "title": "이개호 의원 “3년 연속 ‘국감 우수’…농어민 곁 지킨다”",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fYllNTy0xUWR2MUhjLXZTYmFmdmNBZTVCQTFOSWtUYXdJTk5zdU5VWjg3X1MxRFNWaGdKODZIQ01qaHZ5LXFRUC1tMWhjS1NqbU1ReVRWNVdJRnp2Vi1RRkFrb2FlY0k?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLWFJIM1AwRWRSajl4X0dvZEZjdWxtalltdUhzVHpCb0NZVHBsUkpVM3FBalpERWlWbnVRUVRNVklDTzl4TTNVMlZDc0VlZEtZN3lzcVh5V29QblZYMlV4S3hxY3l5QQ?oc=5",
    "date": "2026-12-20",
    "source": "전남타임스",
    "score": 2,
@@ -106,6 +119,44 @@
    "members": [],
    "first_seen": "2026-12-21",
    "health": false
+  },
+  {
+   "title": "조류인플루엔자 인체감염증 국내 유입 대비 제주공항 검역 현장 점검(11.27.금)",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwOGZ3d3dPVElkVDJDUlJpak8zZnFBYzVZZVlLTDd1VTZjNlIzcDBjSU0wWDV6SC00VXAwRmp4bVVJZVlxMUVlVTd0UHU1dnYyTWo3cmRxMFhNWlppTXlweTh3?oc=5",
+   "date": "2026-12-20",
+   "source": "서울Pn",
+   "score": 0,
+   "track": "소관사업",
+   "topic": "검역·해외유입",
+   "agencies": [],
+   "members": [],
+   "first_seen": "2026-12-11",
+   "health": true
+  },
+  {
+   "title": "[2026 국정감사] \"신종마약 늘어나는데 지정은 늑장\"",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ2gwQ2FDSEFSaFlnemJWakpKRmNJVEQxdGxCSUVBQXBHa0xpd1hmckd3QWoySTVaMThkUlNFNENGTXZuOFQ4UTc5c2lVb1FEZk1rUXhKbUFVaDJlbkczck1QVWhZSkNtcWdTT2U3cFFoaE9TNFlZTHlndlhlMWpyeF9wY3N2TzkzV3phdEZ6a0NQVWYxTFg3NnMtcW1fVVJkX3R0czQyU2dQTTcxWDIzaDFLcmllbU5MVHd5bjdsZTZfNzlXRmh3VQ?oc=5",
+   "date": "2026-12-20",
+   "source": "약업신문",
+   "score": 2,
+   "track": "국정감사",
+   "agencies": [],
+   "members": [],
+   "first_seen": "2026-10-28",
+   "health": true
+  },
+  {
+   "title": "공노총 \"공무원연금 폐지…국민연금과 완전 통합\" 주장",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aRURZWlcxT0pPR25UM3lPQjR4SWxMSVBKQXNXelBkaG91Q2VNWXF5cDJRNHFOck5PR0RXTlMxNXp0WDZER25SdGxTR1htamZQcU94TA?oc=5",
+   "date": "2026-12-20",
+   "source": "JTBC",
+   "score": 0,
+   "track": "소관사업",
+   "topic": "연금",
+   "agencies": [],
+   "members": [],
+   "first_seen": "2026-12-21",
+   "health": true
   },
   {
    "title": "요양원 안 가도 집에서 다시 걷는다! 단돈 1만 500원으로 전문 치료사가 직접 찾아오는 '재택자립훈련' 전격 개시",
@@ -747,19 +798,6 @@
    "agencies": [],
    "members": [],
    "first_seen": "2026-12-18",
-   "health": true
-  },
-  {
-   "title": "조류인플루엔자 인체감염증 국내 유입 대비 제주공항 검역 현장 점검(11.27.금)",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwOGZ3d3dPVElkVDJDUlJpak8zZnFBYzVZZVlLTDd1VTZjNlIzcDBjSU0wWDV6SC00VXAwRmp4bVVJZVlxMUVlVTd0UHU1dnYyTWo3cmRxMFhNWlppTXlweTh3?oc=5",
-   "date": "2026-12-17",
-   "source": "서울Pn",
-   "score": 0,
-   "track": "소관사업",
-   "topic": "검역·해외유입",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-12-11",
    "health": true
   },
   {
@@ -1425,19 +1463,6 @@
    "health": false
   },
   {
-   "title": "전업주부 등 366만명 국민연금 제도권으로…‘1인 1연금’ 추진",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc2JHdERiX2NMWUpnaDRLVkNBNmZ2dEhRS2d2NjJpWG9pTjBWUVNXM1pKejRTR0FtRHg4ZmtSRzFfNTRKV0o4TTUyY21WVE1pNG9CLVhjSXlOT1RpdlRhT0dBd1M1RWg1M3ZMSXRlYzNDaWZOVHVhcVZTTGtyWmdjWA?oc=5",
-   "date": "2026-12-15",
-   "source": "이데일리",
-   "score": 0,
-   "track": "소관사업",
-   "topic": "연금",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-12-15",
-   "health": true
-  },
-  {
    "title": "5일 걸리던 마약류 취급 정보 분석…내년엔 5분이면 가능",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sMllsOG5xNXA5WEl0eldxRjNUMnk0QVo5X2d5Zk10Uk5VY3NsVDAybDhpcUVfVWZzMU5JOXRRT1ZpRE55Zkt0Z3Vyem5lWjJMOTFBcjlVVUNBLUJRYzVJVUV1eU1iSVh1OV9rTU1B?oc=5",
    "date": "2026-12-15",
@@ -1568,19 +1593,6 @@
    "score": 0,
    "track": "소관사업",
    "topic": "감염병 대응",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-12-10",
-   "health": true
-  },
-  {
-   "title": "전공의 수도권·비수도권 5대5 배정…수련환경 지원도 차등화",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hOUpjVVU4cEdfdnl2SUlWSTFWcW1HM2hMeVVqNUxiRGlqUXp6ZjFNaEdzZ3ZUdXVnMGFpWFB5Wjc5NlB2U3V4VE5QZjBQRmZLSGt0UE4zUlEwLWJvVXI5cXp6dTZPTnhqQ0JhQQ?oc=5",
-   "date": "2026-12-10",
-   "source": "약사공론",
-   "score": 0,
-   "track": "소관사업",
-   "topic": "의료인력",
    "agencies": [],
    "members": [],
    "first_seen": "2026-12-10",
@@ -4282,18 +4294,6 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fWU9fdm41SzkzYXZNQVRoV0FrREgxY0JRY21ERExZeHgyWHN2YTVJVjh5ak9XWDB3WHdwXzQzVkpTa3I2ejQ0UW1WYzM3MEFiS3VUOVBfeUNvd1VSTEk3encwRlZ0ZmYtZWc?oc=5",
    "date": "2026-10-28",
    "source": "의학신문",
-   "score": 2,
-   "track": "국정감사",
-   "agencies": [],
-   "members": [],
-   "first_seen": "2026-10-28",
-   "health": true
-  },
-  {
-   "title": "[2026 국정감사] \"신종마약 늘어나는데 지정은 늑장\"",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xV0p0aHVKRjlMXzV5bWVab1l3UUh4NzhFbGk3elQ0blgwVGFpYkVEcmxJX21ROExKT1hRaTZMTVJCaVdTS09uUzFKcnRpYjIxcTNEekswQkY3Y0VMZ3VCOGUzU29keDZ1UTUzRHloZlo2dw?oc=5",
-   "date": "2026-10-28",
-   "source": "약업신문",
    "score": 2,
    "track": "국정감사",
    "agencies": [],
